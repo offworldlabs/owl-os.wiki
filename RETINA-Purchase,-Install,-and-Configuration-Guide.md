@@ -899,24 +899,24 @@ word-wrap:break-word'>
 
 Device | Description | Required? | Provided with Offworld Labs   Purchase
 -- | -- | -- | --
-Raspberry Pi (4GB RAM) | Main system   processing | REQUIRED | PROVIDED
+Raspberry Pi (4GB RAM) | Main system processing | REQUIRED | PROVIDED
 Raspberry Pi Case | Case | REQUIRED | PROVIDED
 Raspberry Pi Power Supply | Power Supply | REQUIRED | PROVIDED
-64GB microSD SIM Card | Main system   memory | REQUIRED | PROVIDED
-SDRplay RSPduo | Signal   Measurement | REQUIRED | PROVIDED
-USB A to B | Connects Pi   to RSPduo | REQUIRED | PROVIDED
-Surveillance Antenna | Sensing   Airborne Objects | REQUIRED | NOT
-Reference Antenna | Comparing   reflected signals to original signal | REQUIRED | NOT
-Coax   Cables | RG6 can work,   low loss cables like RG11 recommended. | OPTIONAL | NOT
-Coax   Grounding Block | For lightning   arresting if mounting your antenna in place it could be struck by lightning | RECOMMENDED | NOT
-Grounding   Wire and Rod | For   connecting your Grounding Block to the earth | RECOMMENDED | NOT
-Antenna   Mounts | Discussed   more in install section | OPTIONAL | NOT
-Phone or   Computer | Required to   configure system | REQUIRED | NOT
-SMA   to Coax Adaptors | Needed to   land coax cables into the SDRduo | OPTIONAL | NOT
+64GB microSD SIM Card | Main system memory | REQUIRED | PROVIDED
+SDRplay RSPduo | Signal Measurement | REQUIRED | PROVIDED
+USB A to B | Connects Pi to RSPduo | REQUIRED | PROVIDED
+Surveillance Antenna | Sensing Airborne Objects | REQUIRED | NOT
+Reference Antenna | Comparing reflected signals to original signal | REQUIRED | NOT
+Coax Cables | RG6 can work, low loss cables like RG11 recommended. | OPTIONAL | NOT
+Coax Grounding Block | For lightning   arresting if mounting your antenna in place it could be struck by lightning | RECOMMENDED | NOT
+Grounding Wire and Rod | For connecting your Grounding Block to the earth and service entrance grounding for lighting dissipation | RECOMMENDED | NOT
+Antenna Mounts | Discussed more in install section | OPTIONAL | NOT
+Phone or Computer | Required to configure system | REQUIRED | NOT
+SMA to Coax Adaptors | Needed to land coax cables into the SDRduo | OPTIONAL | NOT
 Ferrites | To remove common mode noise from Coax | RECOMMENDED | NOT
 Coax 50 to 75 Ohm Matching Pad | Can be used to remove some loss connecting 50 to 75 Ohm devices | OPTIONAL | NOT
 Micro HDMI and Monitor with USB Keyboard | For those who   are more capable with linux and want access to the CLI | OPTIONAL | NOT
-Ethernet Cable | For connecting the system over ethernet rather than Wifi for a more stable   connection | OPTIONAL | NOT
+Ethernet Cable | For connecting the system over ethernet rather than Wifi for a more stable connection | OPTIONAL | NOT
 
 <div style='mso-element:comment-list'><![if !supportAnnotations]>
 
