@@ -903,8 +903,8 @@ word-wrap:break-word'>
 <!--StartFragment-->
 
 
-Device | Description | Required? | Provided with Offworld Labs Purchase
--- | -- | -- | --
+Device | Description | Required? | Provided with Offworld Labs Purchase | Link
+-- | -- | -- | -- | --
 Raspberry Pi (4GB RAM) | Main system processing | REQUIRED | PROVIDED 
 Raspberry Pi Case | Case | REQUIRED | PROVIDED
 Raspberry Pi Power Supply | Power Supply | REQUIRED | PROVIDED
