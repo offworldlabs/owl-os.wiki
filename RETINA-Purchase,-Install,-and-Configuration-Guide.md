@@ -33,7 +33,7 @@ Before you purchase your antennas, you first need to decide what tower you will 
 You should first run through Option A, but then Use Option B as your confirmation of Option A.
 1. Install your Pi and RSPduo per the install section
 1. Configure your Pi and RSPduo per the Configuration section.  Follow the normal configuration process but skip the Tower Selection Section since you don't have your final antennas yet
-1. Enter into SDRconnect Mode described in the [SDRconnect Mode](## SDRconnect Mode) section
+1. Enter into SDRconnect Mode described in the SDRconnect Mode section at the bottom of this page
 1. Look for strong pilot signals (6MHz bandwidth "hill" that rises 20-30dB above the neighboring noise) at upper VHF (169 to 216 MHz), UHF (512-608 MHz), and FM (88 to 108 MHz)
 1. Cross reference these results against Option A's Tower Finder results
 
