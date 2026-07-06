@@ -1,4 +1,4 @@
-Before buying antennas, cables, mounting etc. for radar applications, it's advised to first review this Wiki page: [RETINA Purchase, Install, and Configuration Guide](https://github.com/offworldlabs/owl-os/wiki/RETINA-Purchase,-Install,-and-Configuration-Guide)
+Before buying antennas, cables, mounting etc. for radar applications, it's advised to first review this page: [RETINA Purchase, Install, and Configuration Guide](https://github.com/offworldlabs/owl-os/wiki/RETINA-Purchase,-Install,-and-Configuration-Guide)
 
 
 <html xmlns:o="urn:schemas-microsoft-com:office:office"
