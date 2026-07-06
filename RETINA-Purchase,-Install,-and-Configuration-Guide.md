@@ -8,21 +8,25 @@ If you have not yet purchased the system, you should be able to find the system 
 ## RETINA System Overview
 <img width="737" height="493" alt="image" src="https://github.com/user-attachments/assets/08a11c61-5964-4e93-abe2-75ce15f1d7fe" />
 
-You will need a host of components including what can be bought off of our website, here is a full list of what you will or may need to buy to get a system working:
+You will need a host of components including what can be bought off of our website, here is a full list of what you will or may need to buy to get a system working: [Bill Of Materials](https://github.com/offworldlabs/owl-os/wiki/Bill-of-Materials)
 
-PLEASE READ SECTION 5 BEFORE PURCHASING ANTENNAS
-
-
+PLEASE READ THE ORDERING ANTENNAS SECTION BEFORE PURCHASING ANTENNAS
 
 ## Ordering Antennas
 
-### Find Your Local Towers
+### If You Have Ordered Our Hardware
+You are still welcome to 
+Plug 
+
+### If You Have Not Ordered Our Hardware Yet
+
+#### Find Your Local Towers
 Before you purchase your antennas, you first need to decide what tower you will use. This will then determine the antenna shape you will need to purchase.
 1. Go to https://towers.retina.fm/ or if you already have your system installed use the “Find Towers” button in the configuration flow
 1. Figure out your latitude, longitude, and altitude above sea level by allowing tower finder to use your location or searching online
 1. Change the data source to the correct country or you will not get correct results
 
-### Choose Your Frequency
+#### Choose Your Frequency
 1. Find a tower ideally somewhere between 3 and 20 miles of your house
 1. If the tower is too close, within a couple of miles, the SDR can be overwhelmed by its signal and that frequency will not be usable.  Note: these are approximations. Your SDR will tell you the true power of the signal once the system is connected.  There are many factors that affect signal including weather, your mounting location, directions and types of all of the antennas, and other miscellaneous factors.
 1. Prioritize a VHF tower over UHF ideally as it is easier to work with and better for capturing longer-range data
