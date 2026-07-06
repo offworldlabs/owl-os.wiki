@@ -45,7 +45,7 @@ Before you purchase your antennas, you first need to decide what tower you will 
 1. Make sure the Raspberry Pi is inside the protective case and the cooling fan and heatsink installed properly
 1. Connect the Raspberry Pi and RSPduo with the USB A to B cable.  It does not matter which USB slot it is plugged into
 1. Confirm the SIM card is firmly mounted into the Raspberry Pi
-1. Choose a location indoors near a 120V outlet to store these devices and within range of Wi-Fi.  If you have an outdoor waterproof storage case for the items you will still need to make sure you can route a 120 V plug to the case safely.  Choose a location as close to the surveillance antenna as possible to remove losses in signal power over the line
+1. Choose a location indoors near a 120V outlet to store these devices and within range of Wi-Fi.  If you have an outdoor waterproof storage case for the items you will still need to make sure you can route a 120V plug to the case safely.  Choose a location as close to the surveillance antenna as possible to remove losses in signal power over the line
 1. You are welcome to power on the system at any time whether all cables have been connected or not the system is plug and play in any order
 
 If you need to reflash your SIM card to reinstall your operating system for whatever reason follow [these instructions](https://github.com/offworldlabs/owl-os/wiki/OWL-OS-microSD-Card-Imaging) to flash a 64 GB or larger card.
@@ -116,9 +116,9 @@ If you run into issues with your system or downloading data please reach out to 
 ## SDRconnect Mode
 1. Once configuration is complete go to your home dashboard, open up the config tab, click Mode: SDRconnect, and hit Apply Changes
 1. Figure out the IP address of your Pi by:
-  * logging into your router or ISP app and looking up the device IPs currently connected
-  * In windows open up command prompt and enter the command: ping owl.local -4, the IP address will then crop up
-  * we will add the IP address to the network section of owl.local in the not too distant future
+   * logging into your router or ISP app and looking up the device IPs currently connected
+   * In windows open up command prompt and enter the command: ping owl.local -4, the IP address will then crop up
+   * we will add the IP address to the network section of owl.local in the not too distant future
 1. Download the SDR Connect software https://www.sdrplay.com/sdrconnect/
 1. In SDRconnect navigate to the "..." button near the wrench at the top, add and name your Remote device anything, add the IP address found, add port 50000, and leave everything else.  Make sure to test the connection to make sure it is on the network and detecting it properly.
 1.  At the top left of the screen hit the circular arrow to refresh and then it should autodetect the connected system
