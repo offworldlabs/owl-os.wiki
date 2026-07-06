@@ -14,11 +14,7 @@ PLEASE READ THE ORDERING ANTENNAS SECTION BEFORE PURCHASING ANTENNAS
 
 ## Ordering Antennas
 
-### If You Have Ordered Our Hardware
-You are still welcome to 
-Plug 
-
-### If You Have Not Ordered Our Hardware Yet
+### Option A. If You Have Not Ordered or Have Not Received Our Hardware Yet
 
 #### Find Your Local Towers
 Before you purchase your antennas, you first need to decide what tower you will use. This will then determine the antenna shape you will need to purchase.
@@ -33,6 +29,14 @@ Before you purchase your antennas, you first need to decide what tower you will 
 1. If neither VHF nor UHF has decent options you can use FM as well, but you need to make sure you choose a station that has a steady stream of music coming from it as talk will have pauses in signal when there is nothing being said, a steady stream of sound is preferred.  To do this select “Add Frequency” and add 88, 89, 90, etc., all the way to 108 to capture the full range of FM bands that may be in your area
 1. Locate 2-3 towers that could be usable and note their callsigns, frequencies, longitudes, latitudes, and heights above sea level.  Note: It is also recommended that you confirm those callsigns still exist on the FCC website and that the signal is a steady, usable TV channel. High power (>15 kW) is preferred. [https://www.fccinfo.com](https://www.fccinfo.com/cmdpro.php?sz=L&wd=1920)
 
+### Option B. If You Have Ordered and Received Our Hardware Already
+1. Install your Pi and RSPduo per the install section
+1. Configure your Pi and RSPduo per the Configuration section.  Follow the normal configuration process but skip the Tower Selection Section since you don't have your final antennas yet
+1. Once configuration is complete go to your home dashboard, open up the config tab, and click Mode: SDRconnect, and hit Apply Changes
+1. Download the SDR Connect software https://www.sdrplay.com/sdrconnect/
+1. In parallel figure out the IP address of your Pi by going to 
+1. Navigate to the "..." button near the wrench at the top, add a Remote device.  
+
 ### Purchase Your Antennas
 1. Once you have chosen your station or have 2-3 options you are now ready to purchase your antennas
 1. Choose a surveillance antenna that meets the frequencies of the towers you have chosen.  Directional antenna is recommended that ideally has up to a 10 dB gain 
@@ -44,7 +48,7 @@ Before you purchase your antennas, you first need to decide what tower you will 
 1. Make sure the Raspberry Pi is inside the protective case and the cooling fan and heatsink installed properly
 1. Connect the Raspberry Pi and RSPduo with the USB A to B cable.  It does not matter which USB slot it is plugged into
 1. Confirm the SIM card is firmly mounted into the Raspberry Pi
-1. Choose a location indoors near a 120 V outlet to store these devices and within range of Wi-Fi.  If you have an outdoor waterproof storage case for the items you will still need to make sure you can route a 120 V plug to the case safely.  Choose a location as close to the surveillance antenna as possible to remove losses in signal power over the line
+1. Choose a location indoors near a 120V outlet to store these devices and within range of Wi-Fi.  If you have an outdoor waterproof storage case for the items you will still need to make sure you can route a 120 V plug to the case safely.  Choose a location as close to the surveillance antenna as possible to remove losses in signal power over the line
 1. You are welcome to power on the system at any time whether all cables have been connected or not the system is plug and play in any order
 
 If you need to reflash your SIM card to reinstall your operating system for whatever reason follow [these instructions](https://github.com/offworldlabs/owl-os/wiki/OWL-OS-microSD-Card-Imaging) to flash a 64 GB or larger card.
