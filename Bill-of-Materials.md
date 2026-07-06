@@ -903,9 +903,8 @@ word-wrap:break-word'>
 <!--StartFragment-->
 
 
-Device | Description | Required? | Provided with Offworld Labs   Purchase
--- | -- | -- | --
-Raspberry Pi (4GB RAM) | Main system processing | REQUIRED | PROVIDED
+Device | Description | Required? | Provided with Offworld Labs Purchase | Link | -- | --
+Raspberry Pi (4GB RAM) | Main system processing | REQUIRED | PROVIDED | [Available worldwide](https://www.raspberrypi.com/products/raspberry-pi-5/)
 Raspberry Pi Case | Case | REQUIRED | PROVIDED
 Raspberry Pi Power Supply | Power Supply | REQUIRED | PROVIDED
 64GB microSD SIM Card | Main system memory | REQUIRED | PROVIDED
