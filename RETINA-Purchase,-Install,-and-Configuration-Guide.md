@@ -32,10 +32,7 @@ Before you purchase your antennas, you first need to decide what tower you will 
 ### Option B. If You Have Ordered and Received Our Hardware Already
 1. Install your Pi and RSPduo per the install section
 1. Configure your Pi and RSPduo per the Configuration section.  Follow the normal configuration process but skip the Tower Selection Section since you don't have your final antennas yet
-1. Once configuration is complete go to your home dashboard, open up the config tab, and click Mode: SDRconnect, and hit Apply Changes
-1. Download the SDR Connect software https://www.sdrplay.com/sdrconnect/
-1. In parallel figure out the IP address of your Pi by going to 
-1. Navigate to the "..." button near the wrench at the top, add a Remote device.  
+1. 
 
 ### Purchase Your Antennas
 1. Once you have chosen your station or have 2-3 options you are now ready to purchase your antennas
@@ -103,15 +100,29 @@ To validate if you are capturing aerial phenomena above you like planes you will
 Confirm that, when a plane flies by at a certain distance, you then see an expected track on the max hold table at the same distance and time 
 
 ### Experimenting with Other Towers & Hz
-You can always experiment with different Frequencies and this is actually encouraged.  The VHF tower 30 miles away may perform worse than an FM station 10 miles away, it all depends on your situation and setup.  
-Use the validation method described above to compare different performances and see how far out you can capture real data from
+You can always experiment with different Frequencies and this is actually encouraged.  The VHF tower 30 miles away may perform worse than an FM station 10 miles away, it all depends on your situation and setup.  To compare performance you have two options:
+1. Compare frequencies and pilot signals you are receiving using SDRconnect mode and manually check different frequencies and gains. Follow the SDRconnect Mode section walk through below
+1. Use the Validating Your Data method described above to compare different performances and see how far out you can capture real data
 
 ### Data
 All data is made publicly available here: https://dash.retina.fm/
 Navigate to the Data Explorer tab on the left and you will see all the data available for that day from every node
 
-We will define a wiki on data, it's format and how to interpret it in a new page to be linked
+We will define a wiki on data, it's format, and how to interpret it in a new page to be linked
 
 ## Issues
 If you run into issues with your system or downloading data please reach out to [info@offworldlabs.com](mailto:info@offworldlabs.com)
+
+## SDRconnect Mode
+1. Once configuration is complete go to your home dashboard, open up the config tab, click Mode: SDRconnect, and hit Apply Changes
+1. Figure out the IP address of your Pi by:
+* logging into your router or ISP app and looking up the device IPs currently connected
+* In windows open up command prompt and enter the command: ping owl.local -4, the IP address will then crop up
+* we will add the IP address to the network section of owl.local in the not too distant future
+1. Download the SDR Connect software https://www.sdrplay.com/sdrconnect/
+1. In SDRconnect navigate to the "..." button near the wrench at the top, add and name your Remote device anything, add the IP address found, add port 50000, and leave everything else.  Make sure to test the connection to make sure it is on the network and detecting it properly.
+1.  At the top left of the screen hit the circular arrow to refresh and then it should autodetect the connected system
+1.  Hit the green arrow to run
+1.  Click the 2 gears icon at the top left and make sure the sampling is set to it's 10MHz widest and that the gain is set mid way for now
+You are now good to experiment with your antenna and wiring to try to find the best pilot signal to utilize for your node
 
