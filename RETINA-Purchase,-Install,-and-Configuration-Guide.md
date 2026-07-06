@@ -3,7 +3,7 @@
 ### Purchase
 If you’re reading this and you've already bought the kit, Congratulations! Thank you for contributing to science!  
 
-If you have not yet purchased the system, you should be able to find the system here: [here](https://retina.fm) or buy components yourself from the [Bill of Materials](https://github.com/offworldlabs/owl-os/wiki/Bill-of-Materials) (BOM).
+If you have not yet purchased the system, you should be able to find the system here: [Offworld Labs Purchase Page](https://retina.fm) or buy components yourself from the [Bill of Materials](https://github.com/offworldlabs/owl-os/wiki/Bill-of-Materials) (BOM).  Note it will be more expensive purchasing them individually than through Offworld Labs.
 
 ## RETINA System Overview
 <img width="737" height="493" alt="image" src="https://github.com/user-attachments/assets/08a11c61-5964-4e93-abe2-75ce15f1d7fe" />
