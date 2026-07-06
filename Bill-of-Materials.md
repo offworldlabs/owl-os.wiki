@@ -1,6 +1,6 @@
 ### Radio Electronics
 
-Before buying antennas, cables, mounting etc. for radar applications, it's advised to first setup a kit and use the spectrum analyzer function to detect the frequencies available to you in your area. Parts needed:
+Before buying antennas, cables, mounting etc. for radar applications, it's advised to first review this Wiki page: [RETINA Purchase, Install, and Configuration Guide](https://github.com/offworldlabs/owl-os/wiki/RETINA-Purchase,-Install,-and-Configuration-Guide)
 
 **1. Raspberry Pi 5 (2GB+ RAM) with case, fan, and power supply** - [Available worldwide](https://www.raspberrypi.com/products/raspberry-pi-5/)
 
@@ -905,9 +905,7 @@ word-wrap:break-word'>
 
 Device | Description | Required? | Provided with Offworld Labs Purchase | Link
 -- | -- | -- | -- | --
-Raspberry Pi (4GB RAM) | Main system processing | REQUIRED | PROVIDED | [Available worldwide](https://www.raspberrypi.com/products/raspberry-pi-5/)
-Raspberry Pi Case | Case | REQUIRED | PROVIDED
-Raspberry Pi Power Supply | Power Supply | REQUIRED | PROVIDED
+Raspberry Pi (4GB RAM) w/ Case & Power Supply | Main system processing | REQUIRED | PROVIDED | [Available worldwide](https://www.raspberrypi.com/products/raspberry-pi-5/)
 64GB microSD SIM Card | Main system memory | REQUIRED | PROVIDED
 SDRplay RSPduo | Signal Measurement | REQUIRED | PROVIDED
 USB A to B | Connects Pi to RSPduo | REQUIRED | PROVIDED
