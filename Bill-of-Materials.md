@@ -911,6 +911,7 @@ Raspberry Pi Power Supply | Power Supply | REQUIRED | PROVIDED
 64GB microSD SIM Card | Main system memory | REQUIRED | PROVIDED
 SDRplay RSPduo | Signal Measurement | REQUIRED | PROVIDED
 USB A to B | Connects Pi to RSPduo | REQUIRED | PROVIDED
+Telescoping Antenna | Initial Categorization | OPTIONAL | NOT
 Surveillance Antenna | Sensing Airborne Objects | REQUIRED | NOT
 Reference Antenna | Comparing reflected signals to original signal | REQUIRED | NOT
 Coax Cables | RG6 can work, low loss cables like RG11 recommended. | OPTIONAL | NOT
