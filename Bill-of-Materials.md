@@ -1,5 +1,3 @@
-### Radio Electronics
-
 Before buying antennas, cables, mounting etc. for radar applications, it's advised to first review this Wiki page: [RETINA Purchase, Install, and Configuration Guide](https://github.com/offworldlabs/owl-os/wiki/RETINA-Purchase,-Install,-and-Configuration-Guide)
 
 **1. Raspberry Pi 5 (2GB+ RAM) with case, fan, and power supply** - [Available worldwide](https://www.raspberrypi.com/products/raspberry-pi-5/)
