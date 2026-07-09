@@ -27,10 +27,10 @@ Before you purchase your antennas, you first need to decide what tower you will 
 1. Locate 2-3 towers that could be usable and note their callsigns, frequencies, longitudes, latitudes, and heights above sea level.  Note: It is also recommended that you confirm those callsigns still exist on the FCC website and that the signal is a steady, usable TV channel. High power (>15 kW) is preferred. [https://www.fccinfo.com](https://www.fccinfo.com/cmdpro.php?sz=L&wd=1920)
 
 ### Option B. If You Have Already Received Your Hardware
-You should ideally first run through Option A, but can use this section as verification
+Ideally try Option A first as it's simpler for first time users, but you can use this section as verification or in lieu of Option A if you prefer to get more technical
 1. Install your Pi and RSPduo per the install section
 1. Configure your Pi and RSPduo per the Configuration section.  Follow the normal configuration process but skip the Tower Selection Section since you don't have your final antennas yet
-1. Enter into SDRconnect Mode described [here](https://github.com/offworldlabs/owl-os/wiki/3-Signal-Troubleshooting)
+1. Enter into SDRconnect Mode described [here](https://github.com/offworldlabs/owl-os/wiki/3-Signal-Investigation)
 1. Look for strong pilot signals (6MHz bandwidth "hill" that rises 20-30dB above the neighboring noise) at upper VHF (169 to 216 MHz), UHF (512-608 MHz), and FM (88 to 108 MHz)
 1. Cross reference these results against Option A's Tower Finder results
 
@@ -101,7 +101,7 @@ Confirm that, when a plane flies by at a certain distance, you then see an expec
 
 ### Experimenting with Other Towers & Hz
 You can always experiment with different Frequencies and this is actually encouraged.  The VHF tower 30 miles away may perform worse than an FM station 10 miles away, it all depends on your situation and setup.  To compare performance you have two options:
-1. Compare frequencies and pilot signals you are receiving using SDRconnect mode and manually check different frequencies and gains. Follow the SDRconnect Mode section walk through [here](https://github.com/offworldlabs/owl-os/wiki/3-Signal-Troubleshooting)
+1. Compare frequencies and pilot signals you are receiving using SDRconnect mode and manually check different frequencies and gains. Follow the SDRconnect Mode section walk through [here](https://github.com/offworldlabs/owl-os/wiki/3-Signal-Investigation)
 1. Use the Validating Your Data method described above to compare different performances and see how far out you can capture real data
 
 ### Data
@@ -112,6 +112,6 @@ We will define a wiki on data, it's format, and how to interpret it in a new pag
 
 ## Issues
 If you run into issues with your system or downloading data:
-* Troubleshooting steps can be found [here](https://github.com/offworldlabs/owl-os/wiki/3-Signal-Troubleshooting)
+* Troubleshooting steps can be found [here](https://github.com/offworldlabs/owl-os/wiki/3-Signal-Investigation)
 * Or if you still have questions or issues please reach out to [info@offworldlabs.com](mailto:info@offworldlabs.com)
 
