@@ -1,5 +1,8 @@
 **PLEASE READ THE ORDERING ANTENNAS SECTION BEFORE PURCHASING ANTENNAS**
 
+## General Summary
+Please use this page as your initial starting point to learn about the system, how to order antennas, install, and configure your system for the first time.
+
 ## RETINA System Overview
 <img width="737" height="493" alt="image" src="https://github.com/user-attachments/assets/08a11c61-5964-4e93-abe2-75ce15f1d7fe" />
 
@@ -24,7 +27,7 @@ Before you purchase your antennas, you first need to decide what tower you will 
 1. Locate 2-3 towers that could be usable and note their callsigns, frequencies, longitudes, latitudes, and heights above sea level.  Note: It is also recommended that you confirm those callsigns still exist on the FCC website and that the signal is a steady, usable TV channel. High power (>15 kW) is preferred. [https://www.fccinfo.com](https://www.fccinfo.com/cmdpro.php?sz=L&wd=1920)
 
 ### Option B. If You Have Already Received Your Hardware
-You should ideally first run through Option A, but then use this section as verification
+You should ideally first run through Option A, but can use this section as verification
 1. Install your Pi and RSPduo per the install section
 1. Configure your Pi and RSPduo per the Configuration section.  Follow the normal configuration process but skip the Tower Selection Section since you don't have your final antennas yet
 1. Enter into SDRconnect Mode described [here](https://github.com/offworldlabs/owl-os/wiki/3-Signal-Troubleshooting)
