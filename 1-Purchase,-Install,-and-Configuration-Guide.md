@@ -98,7 +98,7 @@ Confirm that, when a plane flies by at a certain distance, you then see an expec
 
 ### Experimenting with Other Towers & Hz
 You can always experiment with different Frequencies and this is actually encouraged.  The VHF tower 30 miles away may perform worse than an FM station 10 miles away, it all depends on your situation and setup.  To compare performance you have two options:
-1. Compare frequencies and pilot signals you are receiving using SDRconnect mode and manually check different frequencies and gains. Follow the SDRconnect Mode section walk through below
+1. Compare frequencies and pilot signals you are receiving using SDRconnect mode and manually check different frequencies and gains. Follow the SDRconnect Mode section walk through [here](https://github.com/offworldlabs/owl-os/wiki/3-Signal-Troubleshooting)
 1. Use the Validating Your Data method described above to compare different performances and see how far out you can capture real data
 
 ### Data
