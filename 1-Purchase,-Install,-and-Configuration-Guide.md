@@ -1,16 +1,10 @@
-## Hardware
-
-### Purchase
-If you’re reading this and you've already bought the kit, Congratulations! Thank you for contributing to science!  
-
-If you have not yet purchased the system, you you can do so here: [Offworld Labs Purchase Page](https://retina.fm) or buy components individually from the [Bill of Materials (BOM)](https://github.com/offworldlabs/owl-os/wiki/Bill-of-Materials).  Note it will be more expensive purchasing them individually than through Offworld Labs.
+**PLEASE READ THE ORDERING ANTENNAS SECTION BEFORE PURCHASING ANTENNAS**
 
 ## RETINA System Overview
 <img width="737" height="493" alt="image" src="https://github.com/user-attachments/assets/08a11c61-5964-4e93-abe2-75ce15f1d7fe" />
 
 The core components of the system will be the Raspberry Pi, the SDRduo, Reference and Surveillance Antennas, and the nearby station you end up selecting as your pilot signal.  The local station emits waves to the surrounding area and the antennas pick up those waves, the SDR digitizes both the reference waves and reflected waves bouncing off of things, and the Pi processes them into something we use to log the data and send data to the cloud for post processing and aerial signature management.  For more on Bistatic Radar and how it works please visit [Offworld Labs](https://offworldlabs.com/)
 
-PLEASE READ THE ORDERING ANTENNAS SECTION BEFORE PURCHASING ANTENNAS
 
 ## Ordering Antennas
 
@@ -29,8 +23,8 @@ Before you purchase your antennas, you first need to decide what tower you will 
 1. If neither VHF nor UHF has decent options you can use FM as well, but you need to make sure you choose a station that has a steady stream of music coming from it as talk will have pauses in signal when there is nothing being said, a steady stream of sound is preferred.  To do this select “Add Frequency” and add 88, 89, 90, etc., all the way to 108 to capture the full range of FM bands that may be in your area
 1. Locate 2-3 towers that could be usable and note their callsigns, frequencies, longitudes, latitudes, and heights above sea level.  Note: It is also recommended that you confirm those callsigns still exist on the FCC website and that the signal is a steady, usable TV channel. High power (>15 kW) is preferred. [https://www.fccinfo.com](https://www.fccinfo.com/cmdpro.php?sz=L&wd=1920)
 
-### Option B. If You Have Already Received Our Hardware
-You should ideally first run through Option A, but then Use this section as confirmation
+### Option B. If You Have Already Received Your Hardware
+You should ideally first run through Option A, but then use this section as verification
 1. Install your Pi and RSPduo per the install section
 1. Configure your Pi and RSPduo per the Configuration section.  Follow the normal configuration process but skip the Tower Selection Section since you don't have your final antennas yet
 1. Enter into SDRconnect Mode described in the SDRconnect Mode section at the bottom of this page
@@ -114,18 +108,7 @@ Navigate to the Data Explorer tab on the left and you will see all the data avai
 We will define a wiki on data, it's format, and how to interpret it in a new page to be linked
 
 ## Issues
-If you run into issues with your system or downloading data please reach out to [info@offworldlabs.com](mailto:info@offworldlabs.com)
-
-## SDRconnect Mode
-1. Once configuration is complete go to your home dashboard, open up the config tab, click Mode: SDRconnect, and hit Apply Changes
-1. Figure out the IP address of your Pi by:
-   * logging into your router or ISP app and looking up the device IPs currently connected
-   * In windows open up command prompt and enter the command: ping owl.local -4, the IP address will then crop up
-   * we will add the IP address to the network section of owl.local in the not too distant future
-1. Download the SDR Connect software https://www.sdrplay.com/sdrconnect/
-1. In SDRconnect navigate to the "..." button near the wrench at the top, add and name your Remote device anything, add the IP address found, add port 50000, and leave everything else.  Make sure to test the connection to make sure it is on the network and detecting it properly.
-1.  At the top left of the screen hit the circular arrow to refresh and then it should autodetect the connected system
-1.  Hit the green arrow to run
-1.  Click the 2 gears icon at the top left and make sure the sampling is set to it's 10MHz widest and that the gain is set mid way for now
-You are now good to experiment with your antenna and wiring to try to find the best pilot signal to utilize for your node
+If you run into issues with your system or downloading data:
+* Troubleshooting steps can be found 
+* please reach out to [info@offworldlabs.com](mailto:info@offworldlabs.com)
 
