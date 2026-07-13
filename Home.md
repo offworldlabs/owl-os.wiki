@@ -6,4 +6,4 @@ If you have not yet purchased the system, you you can do so here: [Offworld Labs
 
 Having Issues? [Troubleshoot Here](https://github.com/offworldlabs/owl-os/wiki/3-Signal-Troubleshooting)
 
-Flashing your own OS? [See Here](https://github.com/offworldlabs/owl-os/wiki/4-OWL-OS-microSD-Card-Imaging)
+Flashing the OS on your own memory card? [See Here](https://github.com/offworldlabs/owl-os/wiki/4-OWL-OS-microSD-Card-Imaging)
