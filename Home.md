@@ -5,3 +5,5 @@ If you have not yet purchased the system, you you can do so here: [Offworld Labs
 **BEFORE PURCHASING ANTENNAS** [**READ HERE**](https://github.com/offworldlabs/owl-os/wiki/1-Purchase,-Install,-and-Configuration-Guide)
 
 Having Issues? [Troubleshoot Here](https://github.com/offworldlabs/owl-os/wiki/3-Signal-Troubleshooting)
+
+Flashing your own OS? [See Here](https://github.com/offworldlabs/owl-os/wiki/4-OWL-OS-microSD-Card-Imaging)
