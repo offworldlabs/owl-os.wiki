@@ -56,7 +56,7 @@ Image curtesy of MIT Lincoln Labs [Video Introductory Series](https://www.youtub
 I've tried to break it down into 3 sections, the signal itself, the hardware we use to receive it, and the Software settings you have available.
 
 ### Signal Propagation
-* Tower Location and Power
+* Tower Location and Power, don't choose a tower too close, but also there is some wiggle room and may be worth testing
 * Tower Antenna Direction
 * VHF vs UHF vs FM reflectivity off atmosphere and trees
 * VHF vs UHF vs FM off of target objects
@@ -65,7 +65,7 @@ I've tried to break it down into 3 sections, the signal itself, the hardware we 
 ### Hardware
 * Chosen Reference and Surveillance Antennas
 * Location of Antenna, indoor/outdoor, mountains/buildings/trees, relative to transmitter and targets, minimum 3-4ft away from neighboring any antennas
-* Direction of Your Antennas, including trees/buildings, vertical orientation
+* Direction of Your Antennas, including trees/buildings, vertical orientation, triangulating an area that is more likely to give hits relative to your location
 * Antenna Phase
 * Antenna Height
 * Cabling Length and Losses
