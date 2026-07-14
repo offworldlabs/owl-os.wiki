@@ -8,7 +8,7 @@ If you have not yet purchased the system, you you can do so here: [Offworld Labs
 
 Note it will be more expensive purchasing them individually than through Offworld Labs.
 
-## Links
+## Guides
 
 [Purchase, Install, and Configuration Guide](https://github.com/offworldlabs/owl-os/wiki/1-Purchase,-Install,-and-Configuration-Guide)
 
