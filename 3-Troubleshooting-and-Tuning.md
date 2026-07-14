@@ -3,9 +3,10 @@ Use this section to learn to open up SDRconnect, review the signals you are best
 
 ## SDRconnect Mode
 You will want to use SDRconnect mode if you you don't seem to be getting any hits on radar or if
-1. Confirm you have reference and surveillance antennas plugged in correctly (ref in input 1, surv in input 2)
+1. Confirm you have reference and surveillance antennas plugged in correctly (reference in input 1, surveillance in input 2)
 1. Download the SDR Connect software [here](https://www.sdrplay.com/sdrconnect/)
 1. Make sure configuration is complete go to your home dashboard, open up the config tab, click Mode: SDRconnect, and hit Apply Changes
+<img width="918" height="876" alt="image" src="https://github.com/user-attachments/assets/7b2ea6a2-f99c-43e5-8290-48b25c3591a5" />
 1. Figure out the IP address of your Pi by:
    * logging into your router or ISP app and looking up the device IPs currently connected
    * In windows open up command prompt and enter the command: ping owl.local -4, the IP address will then crop up
