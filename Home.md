@@ -12,7 +12,7 @@ Note it will be more expensive purchasing them individually than through Offworl
 
 [Purchase, Install, and Configuration Guide](https://github.com/offworldlabs/owl-os/wiki/1-Purchase,-Install,-and-Configuration-Guide)
 
-[Troubleshooting and Tuning Guide](https://github.com/offworldlabs/owl-os/wiki/3-Signal-Troubleshooting)
+[Troubleshooting and Tuning Guide](https://github.com/offworldlabs/owl-os/wiki/3-Troubleshooting-and-Tuning)
 
 Node Data Deep Dive
 
