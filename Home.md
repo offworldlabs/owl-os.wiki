@@ -14,8 +14,8 @@ Note it will be more expensive purchasing them individually than through Offworl
 
 [Troubleshooting Guide](https://github.com/offworldlabs/owl-os/wiki/3-Signal-Troubleshooting)
 
-Flashing the OS on your own memory card? [See Here](https://github.com/offworldlabs/owl-os/wiki/4-OWL-OS-microSD-Card-Imaging)
+[Flashing the OS on your own memory card](https://github.com/offworldlabs/owl-os/wiki/4-OWL-OS-microSD-Card-Imaging)
 
-Node Data
+Node Data Deep Dive
 
 Server Data
