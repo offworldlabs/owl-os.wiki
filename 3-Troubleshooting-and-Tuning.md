@@ -48,27 +48,38 @@ You will want to use SDRconnect mode if you you don't seem to be getting any hit
 4. If you have tried as much as you can and it does not seem to give you a good pilot signal unfortunately you may not be able to use it, sometimes weird nulls occur even with the best signals.
 
 ## Factors Affecting Signal
-### Received Signal
 
-#### In Your Control
+<img width="972" height="543" alt="image" src="https://github.com/user-attachments/assets/0aea805f-1231-4569-9f83-eb1f75da9dac" />
 
-#### Out of Your Control
+Image curtesy of MIT Lincoln Labs [Video Introductory Series](https://www.youtube.com/watch?v=R70ysC8nWoI&list=PLTJdoUbywVaqtAXGpYdIpRsHBnEhpHe8K&index=2) is a great introduction for those who want to deep dive.  
 
+I've tried to break it down into 3 sections, the signal itself, the hardware we use to receive it, and the Software settings you have available.
+
+### Signal Propagation
+* Tower Location and Power
+* Tower Antenna Direction
+* VHF vs UHF vs FM reflectivity off atmosphere and trees
+* VHF vs UHF vs FM off of target objects
+* FM consistant signal issue
 
 ### Hardware
+* Chosen Reference and Surveillance Antennas
+* Location of Antenna, indoor/outdoor, mountains/buildings/trees, relative to transmitter and targets, minimum 3-4ft away from neighboring any antennas
+* Direction of Your Antennas, including trees/buildings, vertical orientation
+* Antenna Phase
+* Antenna Height
+* Cabling Length and Losses
+* Outdoor Option
+* Amplifier Optional
 
-#### In Your Control
+### Configuration Settings
+* Confirm your configuration settings are as intended for the tower signal you are trying to use.  Confirm Center Hz, Lat, Long, and Altitude are all correctly set.
+* Reference Gain Reduction
+* Surveillance Gain Reduction
+* Low Noise Amplifier State
 
-#### Out of Your Control
-
-
-### Signal Processing
-
-#### In Your Control
-
-#### Out of Your Control
+<img width="861" height="870" alt="image" src="https://github.com/user-attachments/assets/e94799bc-01c6-439f-ab1c-0890e9f41a35" />
 
 
-## Reconfigure your system
 
 
