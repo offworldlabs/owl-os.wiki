@@ -9,7 +9,7 @@ Use this section to learn to open up SDRconnect, review the signals you are best
 2. Take note of which systems are rated as Ideal (if none, then use Good).  Prioritize VHF and then UHF.  Save the Callsign, Lat, Long, Altitude, Hz, and expected Rx Power.  It's recommended you save the output of the file somewhere accessible later like in a .txt file, one note, or excel
 
 
-## SDRconnect Mode Setting Up
+## SDRconnect Mode
 You will want to use SDRconnect mode if you you don't seem to be getting any hits on radar or if
 1. Confirm you have reference and surveillance antennas plugged in correctly (reference in input 1, surveillance in input 2)
 2. Download the SDR Connect software [here](https://www.sdrplay.com/sdrconnect/)
