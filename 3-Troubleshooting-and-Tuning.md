@@ -58,11 +58,10 @@ I've tried to break it down into 3 sections, the signal itself, the hardware we 
 
 ### Signal Propagation
 #### Tower Location and Power
-Look for towers that have higher power output [here](https://www.fcc.gov/media/engineering/dtvmaps).  Something outputting 15kW from 10mi away may be better than 60kW at 40mi away or vice versa.  
-On the tower finder it's not recommended you choose a tower too close at first, but there is some wiggle room and it is worth testing with if your initial chosen tower options are not working out.
+Use the [FCC DTV tower finder](https://www.fcc.gov/media/engineering/dtvmaps) to look for transmitters with high power output. Power and distance trade off against each other, so weigh both together: a tower putting out 15 kW from 10 miles away may outperform a 60 kW tower at 40 miles, or vice versa. As a starting point, avoid picking a tower that's too close but there's some wiggle room, so if your first choices aren't working out, a nearby tower is worth testing.
 
 #### Tower Antenna Direction
-use [this website](https://www.fccinfo.com/cmdpro.php?New=New+Search) to determine antenna direction, it shows a diagram of power output of the antenna, this can greatly affect how much power is sent your direction for your reference or for the target area
+Use [FCCInfo](https://www.fccinfo.com/cmdpro.php?New=New+Search) to determine antenna direction, it shows the transmitter's antenna power direction, this can greatly affect how much power is sent your direction for your reference or for the target area.
 
 <img width="416" height="372" alt="image" src="https://github.com/user-attachments/assets/9d9c98f9-f7f3-4d46-b85e-4502f98906c1" />
 
