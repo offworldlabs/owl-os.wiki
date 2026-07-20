@@ -894,10 +894,7 @@ Raspberry Pi Case & Power Supply | Housing & Power | REQUIRED | PROVIDED | [avai
 SDRplay RSPduo | Signal Measurement | REQUIRED | PROVIDED | [Available from Manufacturer worldwide](https://www.sdrplay.uk/purchase/index.php)
 USB A to B | Connects Pi to RSPduo | REQUIRED | PROVIDED | [Available at Digikey worldwide](https://www.digikey.com/en/products/detail/assmann-wsw-components/AK672-2-1/930247)
 Telescoping Antenna | Initial Categorization | OPTIONAL | NOT | [available here](https://a.co/d/0hYprLRZ)
-Surveillance Antenna | Sensing Airborne Objects | REQUIRED | NOT | 
-[1. Low Cost, Close Range, Dual Hz, Wide View](<img width="292" height="19" alt="image" src="https://github.com/user-attachments/assets/0f887056-71ca-48a4-b2f3-387e27dbb49a" />), 
-[2. Mid Cost, Mid Range, Dual Hz, Narrow](https://www.newark.com/stellar-labs/30-2440/vhf-uhf-hdtv-60-mile-fringe-yagi/dp/88W2140), 
-[3. High Cost, Long Range, Dual Hz, Narrow](https://www.newark.com/multicomp-pro/mp008588/tv-antenna-vhf-uhf-1-31m-length/dp/72AJ8358)
+Surveillance Antenna | Sensing Airborne Objects | REQUIRED | NOT
 Reference Antenna | Comparing reflected signals to original signal | REQUIRED | NOT
 Coax Cables | RG6 can work, low loss cables like RG11 recommended. | OPTIONAL | NOT
 Coax Grounding Block | For lightning   arresting if mounting your antenna in place it could be struck by lightning | RECOMMENDED | NOT
