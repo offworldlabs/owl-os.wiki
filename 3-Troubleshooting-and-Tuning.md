@@ -8,6 +8,7 @@ Use this section to learn to open up SDRconnect, review the signals you are best
 
 2. Take note of which systems are rated as Ideal (if none, then use Good).  Prioritize VHF and then UHF.  Save the Callsign, Lat, Long, Altitude, Hz, and expected Rx Power.  It's recommended you save the output of the file somewhere accessible later like in a .txt file, one note, or excel
 
+3. [The FCC](https://www.fcc.gov/media/engineering/dtvmaps) has a good tool to help you figure out towers in your local area and their power output as well
 
 ## SDRconnect Mode
 You will want to use SDRconnect mode if you you don't seem to be getting any hits on radar or if
@@ -56,29 +57,45 @@ Image curtesy of MIT Lincoln Labs [Video Introductory Series](https://www.youtub
 I've tried to break it down into 3 sections, the signal itself, the hardware we use to receive it, and the Software settings you have available.
 
 ### Signal Propagation
-* Tower Location and Power, don't choose a tower too close, but also there is some wiggle room and may be worth testing
-* Tower Antenna Direction
-* VHF vs UHF vs FM reflectivity off atmosphere and trees
-* VHF vs UHF vs FM off of target objects
-* FM consistent signal issue FM range resolution collapses during quiet/spoken passages because instantaneous bandwidth drops and cochannel (multiple signals closer in Hz)
+#### Tower Location and Power
+Look for towers that have higher power output [here](https://www.fcc.gov/media/engineering/dtvmaps).  Something outputting 15kW from 10mi away may be better than 60kW at 40mi away or vice versa.  
+On the tower finder it's not recommended you choose a tower too close at first, but there is some wiggle room and it is worth testing with if your initial chosen tower options are not working out.
+
+#### Tower Antenna Direction
+use [this website](https://www.fccinfo.com/cmdpro.php?New=New+Search) to determine antenna direction, it shows a diagram of power output of the antenna, this can greatly affect how much power is sent your direction for your reference or for the target area
+
+<img width="416" height="372" alt="image" src="https://github.com/user-attachments/assets/9d9c98f9-f7f3-4d46-b85e-4502f98906c1" />
+
+#### VHF, UHF, FM Reflectivity
+VHF and FM (FM ~100 MHz and VHF ~200 MHz, wavelengths of ~1.5–3 m) diffract around and penetrate obstacles well, so they bend past buildings and pass through trees with little loss and refract/duct through the atmosphere to reach well beyond line-of-sight — but their long wavelength reflects only weakly off small or building-sized structures. 
+
+UHF (~500 MHz, ~0.6 m) reflects strongly off buildings and aircraft, giving cleaner, sharper target echoes at short range, but foliage absorbs and scatters it heavily (leaves and branches approach its wavelength) and it propagates largely line-of-sight, so at long range terrain and trees shadow it far more than FM/VHF. Net: UHF wins on short-range (~0-40km) target reflectivity and resolution, while FM/VHF win on long-range (>40km) coverage because they diffract around clutter and duct over the horizon rather than reflecting or being blocked by it.
+
+FM's main weakness as an illuminator is its content-dependent signal: transmitted bandwidth follows the program audio, so range resolution sharpens during loud, complex music but collapses during speech or quiet passages — detection quality fluctuates with whatever's on air. Its narrow bandwidth also gives coarse range resolution at best, and the long ~3 m wavelength reflects only weakly off aircraft.
+
+Our goal is to capture targets as far away as possible with the system which is why VHF is preferred when possible
 
 ### Hardware
-* Chosen Reference and Surveillance Antennas
-* Location of Antenna, indoor/outdoor, mountains/buildings/trees, relative to transmitter and targets, minimum 3-4ft away from neighboring any antennas
-* Direction of Your Antennas, line of sight with trees/buildings, vertical orientation, broadside of your Bistatic Geometry Baseline just not directly, away from Tx for Ref-Surv isolation
-* Antenna Polarization. it's worth rotating the surv antenna through a few slant angles to find where the DPI ridge bottoms out — the best trade might be a slant, not a clean 90°.
-* Antenna Height
-* Cabling Length and Losses
-* Cable Type RG6 vs RG11
-* Ferrite Noise
-* Outdoor Option
-* Amplifier Optional
+#### Chosen Reference and Surveillance Antennas
+#### Location of Antenna
+indoor/outdoor, mountains/buildings/trees, relative to transmitter and targets, minimum 3-4ft away from neighboring any antennas
+#### Direction of Your Antennas
+line of sight with trees/buildings, vertical orientation, broadside of your Bistatic Geometry Baseline just not directly, away from Tx for Ref-Surv isolation
+#### Antenna Polarization
+it's worth rotating the surv antenna through a few slant angles to find where the DPI ridge bottoms out — the best trade might be a slant, not a clean 90°.
+#### Antenna Height
+#### Cabling Length and Losses
+#### Cable Type RG6 vs RG11
+#### Ferrite Noise
+#### Outdoor Option
+#### Amplifier Optional
 
 ### Configuration Settings
-* Confirm your configuration settings are as intended for the tower signal you are trying to use.  Confirm Center Hz, Lat, Long, and Altitude are all correctly set.
-* Reference Gain Reduction
-* Surveillance Gain Reduction
-* Low Noise Amplifier State
+#### Reconfirm 
+configuration settings are as intended for the tower signal you are trying to use.  Confirm Center Hz, Lat, Long, and Altitude are all correctly set.
+#### Reference Gain Reduction
+#### Surveillance Gain Reduction
+#### Low Noise Amplifier State
 
 <img width="861" height="870" alt="image" src="https://github.com/user-attachments/assets/e94799bc-01c6-439f-ab1c-0890e9f41a35" />
 
