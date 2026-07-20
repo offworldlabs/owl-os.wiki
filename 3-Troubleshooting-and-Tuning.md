@@ -60,15 +60,17 @@ I've tried to break it down into 3 sections, the signal itself, the hardware we 
 * Tower Antenna Direction
 * VHF vs UHF vs FM reflectivity off atmosphere and trees
 * VHF vs UHF vs FM off of target objects
-* FM consistant signal issue
+* FM consistent signal issue FM range resolution collapses during quiet/spoken passages because instantaneous bandwidth drops and cochannel (multiple signals closer in Hz)
 
 ### Hardware
 * Chosen Reference and Surveillance Antennas
 * Location of Antenna, indoor/outdoor, mountains/buildings/trees, relative to transmitter and targets, minimum 3-4ft away from neighboring any antennas
-* Direction of Your Antennas, including trees/buildings, vertical orientation, triangulating an area that is more likely to give hits relative to your location
-* Antenna Phase
+* Direction of Your Antennas, line of sight with trees/buildings, vertical orientation, broadside of your Bistatic Geometry Baseline just not directly, away from Tx for Ref-Surv isolation
+* Antenna Polarization. it's worth rotating the surv antenna through a few slant angles to find where the DPI ridge bottoms out — the best trade might be a slant, not a clean 90°.
 * Antenna Height
 * Cabling Length and Losses
+* Cable Type RG6 vs RG11
+* Ferrite Noise
 * Outdoor Option
 * Amplifier Optional
 
