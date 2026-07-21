@@ -86,13 +86,19 @@ Within the possible options of antennas that could pick up the frequency you are
 * [TV Antenna 3](https://www.newark.com/multicomp-pro/mp008588/tv-antenna-vhf-uhf-1-31m-length/dp/72AJ8358) dual longer distance, built in amplifier, narrow
 There are also antennas that specialize in only receiving VHF or only UHF, but getting one capable of both VHF and UHF is recommended to give you more versatility when finding a tower.
 
+#### Antenna Height
+Mounting antennas as high as possible extends your radio horizon and gives a clearer line of sight over houses, trees, and terrain that would otherwise block or shadow both the transmitter signal and target returns. Height also lifts the antenna above nearby ground clutter and surface-level multipath, improving your signal-to-clutter ratio and letting you detect lower and more distant targets.
+
 #### Location and Direction of Antenna
 Antenna placement strongly affects performance. Outdoor mounting is strongly preferred over indoor, since walls, roofing, and wiring attenuate and reflect signals, adding clutter and reducing sensitivity. 
+
 Surrounding terrain and obstructions matter: houses, buildings, mountains, and dense trees can block, shadow, or reflect the signals you're trying to receive, so a clear, elevated line of sight toward your transmitter and target airspace is ideal. 
+
 Keep each antenna at least 3–4 ft away from any neighboring antennas to minimize mutual coupling and cross-interference, which can degrade isolation between your reference and surveillance channels.
+
 For VHF tilt the surveillance antenna upward, roughly ~30° above the horizon, so its main beam looks into the airspace where targets actually are rather than along the ground—this lifts the pattern toward aircraft and higher-altitude objects while steering its lower edge away from ground clutter, buildings, and the surface-skimming direct-path signal, improving your signal-to-clutter ratio.  It has a wide enough beamwidth usually this will cover the majority of the sky.
 
-For UHF choose the tilt deliberately for the range/altitude row you most care about.
+For UHF choose the tilt deliberately for the range/altitude row you most care about:
 <html xmlns:o="urn:schemas-microsoft-com:office:office"
 xmlns:x="urn:schemas-microsoft-com:office:excel"
 xmlns="http://www.w3.org/TR/REC-html40">
@@ -161,14 +167,45 @@ Tilt (deg) | Range to 1 km target (km) | Range to 3 km target (km) | Range to 10
 
 
 #### Transmitter, Receiver, and Target Geometry
-broadside of your Bistatic Geometry Baseline just not directly, away from Tx for Ref-Surv isolation
+Depending on where the antenna is and which direction it is facing it will affect where you should point your antenna to get the strongest reflections.  In an ideal world you would want to point your surveillance antenna broadside or to a point on a perpendicular line to the baseline and in an area with strong signal.  
+
+**Example 1**
+
+In the case of living on the edge of the antenna's signal there is likely a single area of strongest reflections.
+
+<img width="1174" height="650" alt="image" src="https://github.com/user-attachments/assets/76f0fe3c-8014-4375-88b1-a72f098dbe55" />
+
+Your antennas would probably need to look something like this:
+
+<img width="773" height="741" alt="image" src="https://github.com/user-attachments/assets/3f9786aa-e551-4a9f-8163-d2252312554d" />
+
+**Example 2**
+
+If your node is directly in the path of the transmitter azimuth you likely have two strong areas of reflection you can use.  Just make sure not to point your surveillance toward the transmitter itself as it will interfere with your target signals
+
+<img width="1263" height="751" alt="image" src="https://github.com/user-attachments/assets/7148c070-db31-4b79-a194-104a234afa25" />
+
+**Example 3**
+
+Living on the side away from the antenna azimuth you likely still have two points to choose from but they will be weaker than if the node was within the area of signal transmission
+
+<img width="1286" height="722" alt="image" src="https://github.com/user-attachments/assets/6961b04a-b722-427f-9fca-93d71ceffc1e" />
+
+It is also best to point your surveillance antenna away from the transmitting station as much as possible as most antennas have attenuated signal from the rear of the antenna and increase gain from the front, this helps separate the targets signal power relative to the originally transmitted signal.  This means there can be some tradeoff to trying to point it toward the perpendicular of the baseline vs pointing it away from the transmitting signal, it takes experimenting to find the best SNR.
+
+<img width="788" height="743" alt="image" src="https://github.com/user-attachments/assets/ecad2294-3cfa-486b-8c4c-e288a1c97223" />
 
 #### Antenna Polarization
-it's worth rotating the surv antenna through a few slant angles to find where the DPI ridge bottoms out — the best trade might be a slant, not a clean 90°.
-#### Antenna Height
+You're local tower will also have a polarization associated with it, you should try to match the reference to the transmitting tower's polarization.  
+
+<img width="1028" height="513" alt="image" src="https://github.com/user-attachments/assets/2702e349-27bf-4c76-ab48-b0d3fda456d7" />
+
+Rotate the surveillance antenna through vertical, horizontal, and several slant angles, logging the DPI ridge level at each while watching target returns. Since the Tx is likely vertical, full cross-pol (horizontal) suppresses DPI most but also kills target signal—so the best setting is usually a slant compromise, not a clean 90°, where the DPI ridge bottoms out without gutting sensitivity.
+
 #### Cabling Length and Losses
-#### Cable Type RG6 vs RG11
-#### Ferrite Noise
+Cable Type RG6 vs RG11
+Ferrite Noise
+
 #### Outdoor Option
 #### Amplifier Optional
 
