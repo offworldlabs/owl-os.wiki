@@ -93,14 +93,74 @@ Keep each antenna at least 3–4 ft away from any neighboring antennas to minimi
 For VHF tilt the surveillance antenna upward, roughly ~30° above the horizon, so its main beam looks into the airspace where targets actually are rather than along the ground—this lifts the pattern toward aircraft and higher-altitude objects while steering its lower edge away from ground clutter, buildings, and the surface-skimming direct-path signal, improving your signal-to-clutter ratio.  It has a wide enough beamwidth usually this will cover the majority of the sky.
 
 For UHF choose the tilt deliberately for the range/altitude row you most care about.
-**Tilt	Target at 1 km (~3,300 ft)	3 km (~10,000 ft)	10 km (~33,000 ft)**
-5°	       ~11 km out	             ~34 km	             ~114 km
-10°	         ~6 km	                     ~17 km	             ~57 km
-15°	         ~4 km	                     ~11 km	             ~37 km
-20°	         ~3 km	                     ~8 km	             ~27 km
-30°	         ~2 km	                     ~5 km                   ~17 km
-45°	         ~1 km	                     ~3 km	             ~10 km
-60°	         ~1 km	                     ~2 km	             ~6 km
+<html xmlns:o="urn:schemas-microsoft-com:office:office"
+xmlns:x="urn:schemas-microsoft-com:office:excel"
+xmlns="http://www.w3.org/TR/REC-html40">
+
+<head>
+
+<meta name=ProgId content=Excel.Sheet>
+<meta name=Generator content="Microsoft Excel 15">
+<link id=Main-File rel=Main-File
+href="file:///C:/Users/jonfr/AppData/Local/Temp/msohtmlclip1/01/clip.htm">
+<link rel=File-List
+href="file:///C:/Users/jonfr/AppData/Local/Temp/msohtmlclip1/01/clip_filelist.xml">
+<style>
+<!--table
+	{mso-displayed-decimal-separator:"\.";
+	mso-displayed-thousand-separator:"\,";}
+@page
+	{margin:.75in .7in .75in .7in;
+	mso-header-margin:.3in;
+	mso-footer-margin:.3in;}
+tr
+	{mso-height-source:auto;}
+col
+	{mso-width-source:auto;}
+br
+	{mso-data-placement:same-cell;}
+td
+	{padding-top:1px;
+	padding-right:1px;
+	padding-left:1px;
+	mso-ignore:padding;
+	color:black;
+	font-size:11.0pt;
+	font-weight:400;
+	font-style:normal;
+	text-decoration:none;
+	font-family:Calibri, sans-serif;
+	mso-font-charset:0;
+	mso-number-format:General;
+	text-align:general;
+	vertical-align:bottom;
+	border:none;
+	mso-background-source:auto;
+	mso-pattern:auto;
+	mso-protection:locked visible;
+	white-space:nowrap;
+	mso-rotate:0;}
+-->
+</style>
+</head>
+
+<body link="#0563C1" vlink="#954F72">
+
+
+Tilt (deg) | Range to 1 km target (km) | Range to 3 km target (km) | Range to 10 km target (km)
+-- | -- | -- | --
+5 | 11 | 34 | 114
+10 | 6 | 17 | 57
+15 | 4 | 11 | 37
+20 | 3 | 8 | 27
+30 | 2 | 5 | 17
+45 | 1 | 3 | 10
+60 | 1 | 2 | 6
+
+</body>
+
+</html>
+
 
 #### Transmitter, Receiver, and Target Geometry
 broadside of your Bistatic Geometry Baseline just not directly, away from Tx for Ref-Surv isolation
