@@ -74,12 +74,37 @@ FM's main weakness as an illuminator is its content-dependent signal: transmitte
 
 Our goal is to capture targets as far away as possible with the system which is why VHF is preferred when possible
 
+#### Weather
+Weather barely affects passive bistatic radar at FM/VHF/UHF rain, snow, and cloud attenuation are negligible since the wavelengths dwarf raindrops. The real weather factor is atmospheric refractivity: temperature/humidity gradients and ducting (over water or in inversions) bend signals, cause multipath, and can worsen your Direct Path Interference (DPI).
+
 ### Hardware
 #### Chosen Reference and Surveillance Antennas
-#### Location of Antenna
-indoor/outdoor, mountains/buildings/trees, relative to transmitter and targets, minimum 3-4ft away from neighboring any antennas
-#### Direction of Your Antennas
-line of sight with trees/buildings, vertical orientation, broadside of your Bistatic Geometry Baseline just not directly, away from Tx for Ref-Surv isolation
+Within the possible options of antennas that could pick up the frequency you are interested in there are many varieties, some better than others depending on your situation:
+* [Telescopic Antenna](https://www.amazon.com/sspa/click?ie=UTF8&spc=MTo2MzEyNzM2OTIwNjA2ODY3OjE3ODQ2NTYzNDA6c3BfbXRmOjIwMDA4OTY1NDY4MDE1MTo6MDo6&url=%2FPOBADY-Sections-Telescopic-Connector-Replacement%2Fdp%2FB09BVNK7WV%2Fref%3Dsr_1_9_sspa%3Fcrid%3D1AU1COCHW5DZM%26dib%3DeyJ2IjoiMSJ9.cnxGRTSqp2_xyrZT9aey7IU1QKqW7CzaDBlru8zgRtnRWKLkvXIkFNXjjJABQN3IDFPA4S4w9QRfhEXBaMuJwepA6Zzp-P1_dIloKjPGMK9xwi6vQfsgWdN4Yen2TJyHpXlYRM17sJEq6izyXtcJ9NaEvXuCJKYLfWciEz-XSBEUNF5gi5qU4oB7_ywWozt0ry-UsV-0BqUfjOCAHrkAp-9a51KTyfq9dRjugS-tTF4.hqooXifHdkXMRRNyy7XDv0V3wmOr2nhNGmjeLXfXVHI%26dib_tag%3Dse%26keywords%3Dadjustable%2Bantenna%26qid%3D1784656340%26sprefix%3Dadjustable%2Bantenna%252Caps%252C162%26sr%3D8-9-spons%26sp_csd%3Dd2lkZ2V0TmFtZT1zcF9tdGY%26psc%3D1) very cheap, close range, very wide view, single Hz
+* [TV Antenna 1](https://www.newark.com/multicomp-pro/mp011355/tv-antenna-uhf-vhf-470-862mhz/dp/67AK8810) cheap, close range, dual Hz, wide view
+* [TV Antenna 2](https://www.newark.com/stellar-labs/30-2440/vhf-uhf-hdtv-60-mile-fringe-yagi/dp/88W2140) dual middle cost, middle everything, narrowest beamwidth
+* [TV Antenna 3](https://www.newark.com/multicomp-pro/mp008588/tv-antenna-vhf-uhf-1-31m-length/dp/72AJ8358) dual longer distance, built in amplifier, narrow
+There are also antennas that specialize in only receiving VHF or only UHF, but getting one capable of both VHF and UHF is recommended to give you more versatility when finding a tower.
+
+#### Location and Direction of Antenna
+Antenna placement strongly affects performance. Outdoor mounting is strongly preferred over indoor, since walls, roofing, and wiring attenuate and reflect signals, adding clutter and reducing sensitivity. 
+Surrounding terrain and obstructions matter: houses, buildings, mountains, and dense trees can block, shadow, or reflect the signals you're trying to receive, so a clear, elevated line of sight toward your transmitter and target airspace is ideal. 
+Keep each antenna at least 3–4 ft away from any neighboring antennas to minimize mutual coupling and cross-interference, which can degrade isolation between your reference and surveillance channels.
+For VHF tilt the surveillance antenna upward, roughly ~30° above the horizon, so its main beam looks into the airspace where targets actually are rather than along the ground—this lifts the pattern toward aircraft and higher-altitude objects while steering its lower edge away from ground clutter, buildings, and the surface-skimming direct-path signal, improving your signal-to-clutter ratio.  It has a wide enough beamwidth usually this will cover the majority of the sky.
+
+For UHF choose the tilt deliberately for the range/altitude row you most care about.
+**Tilt	Target at 1 km (~3,300 ft)	3 km (~10,000 ft)	10 km (~33,000 ft)**
+5°	       ~11 km out	             ~34 km	             ~114 km
+10°	         ~6 km	                     ~17 km	             ~57 km
+15°	         ~4 km	                     ~11 km	             ~37 km
+20°	         ~3 km	                     ~8 km	             ~27 km
+30°	         ~2 km	                     ~5 km                   ~17 km
+45°	         ~1 km	                     ~3 km	             ~10 km
+60°	         ~1 km	                     ~2 km	             ~6 km
+
+#### Transmitter, Receiver, and Target Geometry
+broadside of your Bistatic Geometry Baseline just not directly, away from Tx for Ref-Surv isolation
+
 #### Antenna Polarization
 it's worth rotating the surv antenna through a few slant angles to find where the DPI ridge bottoms out — the best trade might be a slant, not a clean 90°.
 #### Antenna Height
