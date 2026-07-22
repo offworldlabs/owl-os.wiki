@@ -167,7 +167,7 @@ Tilt (deg) | Range to 1 km target (km) | Range to 3 km target (km) | Range to 10
 
 
 #### Transmitter, Receiver, and Target Geometry
-Depending on where the antenna is and which direction it is facing it will affect where you should point your antenna to get the strongest reflections.  In an ideal world you would want to point your surveillance antenna broadside or to a point on a perpendicular line to the baseline and in an area with strong signal.  
+Depending on where the antenna is and which direction it is facing it will affect where you should point your antenna to get the strongest reflections.  In an ideal situation you would want to point your surveillance antenna broadside to a point on a perpendicular line to the baseline and in an area with strong signal probably as close to the azimuth as possible.
 
 **Example 1**
 
