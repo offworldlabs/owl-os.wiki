@@ -171,7 +171,7 @@ Depending on where the antenna is and which direction it is facing it will affec
 
 **Example 1**
 
-In the case of living on the edge of the antenna's signal there is likely a single area of strongest reflections.
+In the case of living on the edge of the antenna's signal there is likely a single area of strongest reflections.  As mentioned above draw an imaginary line perpendicular to the baseline and find where it lines up with the azimuth of the signal best, this will likely be your area of strongest reflection reception.
 
 <img width="1174" height="650" alt="image" src="https://github.com/user-attachments/assets/76f0fe3c-8014-4375-88b1-a72f098dbe55" />
 
