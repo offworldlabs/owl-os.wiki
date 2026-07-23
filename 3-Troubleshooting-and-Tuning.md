@@ -66,13 +66,15 @@ To first find strong signals in your area that could be usable you will want to 
 
 ### Signal Physics
 
+This is a great introduction for those who want to deep dive the basics of radar  [Video Introductory Series](https://www.youtube.com/watch?v=R70ysC8nWoI&list=PLTJdoUbywVaqtAXGpYdIpRsHBnEhpHe8K&index=2).  They Introduce the basic physics of radar and the wave equation:
+
 <img width="972" height="543" alt="image" src="https://github.com/user-attachments/assets/0aea805f-1231-4569-9f83-eb1f75da9dac" />
 
-Image curtesy of MIT Lincoln Labs [Video Introductory Series](https://www.youtube.com/watch?v=R70ysC8nWoI&list=PLTJdoUbywVaqtAXGpYdIpRsHBnEhpHe8K&index=2) is a great introduction for those who want to deep dive the basics of radar.  
-
-I've tried to break down into 3 sections things affecting signal both in and out of our control: the signal itself, the hardware set up we use to receive it, and the software settings you have available to tweak.
+Image curtesy of MIT Lincoln Labs
 
 ### Signal Propagation
+I've tried to break down into 3 sections things affecting signal both in and out of our control: the signal itself, the hardware set up we use to receive it, and the software settings you have available to tweak.
+
 #### Tower Location and Power
 Use the [FCC DTV tower finder](https://www.fcc.gov/media/engineering/dtvmaps) to look for transmitters with high power output. Power and distance trade off against each other, so weigh both together: a tower putting out 15 kW from 10 miles away may outperform a 60 kW tower at 40 miles, or vice versa. As a starting point, avoid picking a tower that's too close but there's some wiggle room, so if your first choices aren't working out, a nearby tower is worth testing.
 
