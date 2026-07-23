@@ -1,6 +1,10 @@
 ## Summary
 Use this section to learn to open up SDRconnect, review the signals you are best receiving, configure your system to that signal, understand factors that may affect signal.  Use this information to just purely check the different signals you could use as options in your area or to help root cause why you may not be picking up targets.
 
+## Known Issues - to update
+* My Radar Screen is turning green and crashing
+* My system is powered on but not online and not displaying a wifi access point node setup
+
 ## Find Theoretical Best Signals
 1. Go to https://towers.retina.fm/, Use My Location, and make sure the correct Data Source is selected
 
