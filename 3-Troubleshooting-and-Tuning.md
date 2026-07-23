@@ -202,19 +202,19 @@ You're local tower will also have a polarization associated with it, you should 
 
 Rotate the surveillance antenna through vertical, horizontal, and several slant angles, logging the DPI ridge level at each while watching target returns. Since the Tx is likely vertical, full cross-pol (horizontal) suppresses DPI most but also kills target signal—so the best setting is usually a slant compromise, not a clean 90°, where the DPI ridge bottoms out without gutting sensitivity.
 
-#### Cabling Length and Losses
+#### Cabling Length and Losses - to update
 Cable Type RG6 vs RG11
 Ferrite Noise
 
-#### Outdoor Option
-#### Amplifier Optional
+#### Outdoor Option - to update
+#### Amplifier Optional - to update
 
-### Configuration Settings
-#### Reconfirm 
+### Configuration Settings - to update
+#### Reconfirm - to update
 configuration settings are as intended for the tower signal you are trying to use.  Confirm Center Hz, Lat, Long, and Altitude are all correctly set.
-#### Reference Gain Reduction
-#### Surveillance Gain Reduction
-#### Low Noise Amplifier State
+#### Reference Gain Reduction - to update
+#### Surveillance Gain Reduction - to update
+#### Low Noise Amplifier State - to update
 
 <img width="861" height="870" alt="image" src="https://github.com/user-attachments/assets/e94799bc-01c6-439f-ab1c-0890e9f41a35" />
 
