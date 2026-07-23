@@ -1,5 +1,13 @@
 ## Summary
-Use this section to learn to open up SDRconnect, review the signals you are best receiving, configure your system to that signal, understand factors that may affect signal.  Use this information to just purely check the different signals you could use as options in your area or to help root cause why you may not be picking up targets.
+Use this page to:
+* Check out known issues
+* Learn how to use SDRconnect to find viable signals
+* Adjust hardware and software to configure your system to best receive a signals
+* Understand node data and run AB comparisons to validate your best system configuration
+
+Disclaimer: some of this information may be wrong due to my own knowledge and I apologize ahead of time and will update this page as best I can as I learn more as well.  Please feel free to shoot me a message at jonathan@offworldlabs.com if I am misstating concepts/ideas here.
+
+Use this information to just purely check the different signals you could use as options in your area or to help root cause why you may not be picking up targets.
 
 ## Known Issues - to update
 * My Radar Screen is turning green and crashing
@@ -52,7 +60,7 @@ To first find strong signals in your area that could be usable you will want to 
 <img width="1154" height="536" alt="image" src="https://github.com/user-attachments/assets/a825d9c7-615d-4f97-8984-768e9222ee6f" />
 
 3. You may need to adjust your system in different ways to improve the reception of the pilot signal and then recheck the pilot signal, moving an antenna or cable in a small way can have surprising increases or decreases in signal quality.  Factors that may improve your signal quality are listed in the next sections.  Ideally we are looking for both a strong pilot signal that stands at least >10dB above the noise, a great SNR will be >30dB above
-4. If you have tried as much as you can and it does not seem to give you a good pilot signal unfortunately you may not be able to use it, sometimes weird nulls occur even with the best signals.
+4. If you have tried as much as you can and it does not seem to give you a good pilot signal unfortunately you may not be able to use it, sometimes weird nulls occur even with the best signals. 
 
 ## Factors Affecting Signal
 
@@ -228,4 +236,11 @@ configuration settings are as intended for the tower signal you are trying to us
 
 
 
+## Comparing Trace Results - to expand section
+Once you have confirmed signals you know are viable for use you will probably need to do some AB testing.  For each frequency you are interested in you will need to set up your hardware in the correct configuration to best receive the signal and detect anomalies (see Hardware Set Up section below for more on this) and the correct configuration settings set to measure it (see Software Configuration section below for more).  
 
+To do this you will have to understand the data the node creates and what better vs worse data will look like.
+
+### Node Trace Data - to expand section
+
+### AB Testing with Node Trace Data - to expand section
