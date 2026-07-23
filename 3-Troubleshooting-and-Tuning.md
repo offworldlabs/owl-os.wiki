@@ -9,7 +9,7 @@ Disclaimer: some of this information may be wrong due to my own knowledge and I 
 
 Use this information to just purely check the different signals you could use as options in your area or to help root cause why you may not be picking up targets.
 
-## Known Issues - to update
+## Known Issues - to expand
 * My Radar Screen is turning green and crashing
 * My system is powered on but not online and not displaying a wifi access point node setup
 
