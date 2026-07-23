@@ -5,7 +5,9 @@ Use this section to learn to open up SDRconnect, review the signals you are best
 * My Radar Screen is turning green and crashing
 * My system is powered on but not online and not displaying a wifi access point node setup
 
-## Find Theoretical Best Signals
+## Finding a Usable Signal
+
+### Find Theoretical Best Signals
 1. Go to https://towers.retina.fm/, Use My Location, and make sure the correct Data Source is selected
 
 <img width="1319" height="833" alt="image" src="https://github.com/user-attachments/assets/5dc06d81-d756-4c4d-8558-cbff48b937ae" />
@@ -14,8 +16,8 @@ Use this section to learn to open up SDRconnect, review the signals you are best
 
 3. [The FCC](https://www.fcc.gov/media/engineering/dtvmaps) has a good tool to help you figure out towers in your local area and their power output as well
 
-## SDRconnect Mode
-You will want to use SDRconnect mode if you you don't seem to be getting any hits on radar or if
+### SDRconnect Mode
+To first find strong signals in your area that could be usable you will want to use SDRconnect mode.
 1. Confirm you have reference and surveillance antennas plugged in correctly (reference in input 1, surveillance in input 2)
 2. Download the SDR Connect software [here](https://www.sdrplay.com/sdrconnect/)
 3. Make sure configuration is complete go to your home dashboard, open up the config tab, click Mode: SDRconnect, and hit Apply Changes
@@ -43,7 +45,7 @@ You will want to use SDRconnect mode if you you don't seem to be getting any hit
 <img width="1153" height="596" alt="image" src="https://github.com/user-attachments/assets/f8735a51-6de5-4f6c-9809-8c06c7b2f731" />
 
 
-## Expected Signals vs Actual
+### Expected Signals vs Actual
 1. Open the reference channel 1 input and center the Hz on one of the Hz from the table you would like to test and make sure the red selected measurement point is also centered on it
 2. A strongly received pilot signal will show up with +/-3MHz from the pilot Hz above the noise
 
@@ -54,11 +56,13 @@ You will want to use SDRconnect mode if you you don't seem to be getting any hit
 
 ## Factors Affecting Signal
 
+### Signal Physics
+
 <img width="972" height="543" alt="image" src="https://github.com/user-attachments/assets/0aea805f-1231-4569-9f83-eb1f75da9dac" />
 
-Image curtesy of MIT Lincoln Labs [Video Introductory Series](https://www.youtube.com/watch?v=R70ysC8nWoI&list=PLTJdoUbywVaqtAXGpYdIpRsHBnEhpHe8K&index=2) is a great introduction for those who want to deep dive.  
+Image curtesy of MIT Lincoln Labs [Video Introductory Series](https://www.youtube.com/watch?v=R70ysC8nWoI&list=PLTJdoUbywVaqtAXGpYdIpRsHBnEhpHe8K&index=2) is a great introduction for those who want to deep dive the basics of radar.  
 
-I've tried to break it down into 3 sections, the signal itself, the hardware we use to receive it, and the Software settings you have available.
+I've tried to break down into 3 sections things affecting signal both in and out of our control: the signal itself, the hardware set up we use to receive it, and the software settings you have available to tweak.
 
 ### Signal Propagation
 #### Tower Location and Power
@@ -81,7 +85,7 @@ Our goal is to capture targets as far away as possible with the system which is 
 #### Weather
 Weather barely affects passive bistatic radar at FM/VHF/UHF rain, snow, and cloud attenuation are negligible since the wavelengths dwarf raindrops. The real weather factor is atmospheric refractivity: temperature/humidity gradients and ducting (over water or in inversions) bend signals, cause multipath, and can worsen your Direct Path Interference (DPI).
 
-### Hardware
+### Hardware Set Up
 #### Chosen Reference and Surveillance Antennas
 Within the possible options of antennas that could pick up the frequency you are interested in there are many varieties, some better than others depending on your situation:
 * [Telescopic Antenna](https://www.amazon.com/sspa/click?ie=UTF8&spc=MTo2MzEyNzM2OTIwNjA2ODY3OjE3ODQ2NTYzNDA6c3BfbXRmOjIwMDA4OTY1NDY4MDE1MTo6MDo6&url=%2FPOBADY-Sections-Telescopic-Connector-Replacement%2Fdp%2FB09BVNK7WV%2Fref%3Dsr_1_9_sspa%3Fcrid%3D1AU1COCHW5DZM%26dib%3DeyJ2IjoiMSJ9.cnxGRTSqp2_xyrZT9aey7IU1QKqW7CzaDBlru8zgRtnRWKLkvXIkFNXjjJABQN3IDFPA4S4w9QRfhEXBaMuJwepA6Zzp-P1_dIloKjPGMK9xwi6vQfsgWdN4Yen2TJyHpXlYRM17sJEq6izyXtcJ9NaEvXuCJKYLfWciEz-XSBEUNF5gi5qU4oB7_ywWozt0ry-UsV-0BqUfjOCAHrkAp-9a51KTyfq9dRjugS-tTF4.hqooXifHdkXMRRNyy7XDv0V3wmOr2nhNGmjeLXfXVHI%26dib_tag%3Dse%26keywords%3Dadjustable%2Bantenna%26qid%3D1784656340%26sprefix%3Dadjustable%2Bantenna%252Caps%252C162%26sr%3D8-9-spons%26sp_csd%3Dd2lkZ2V0TmFtZT1zcF9tdGY%26psc%3D1) very cheap, close range, very wide view, single Hz
@@ -213,7 +217,7 @@ Ferrite Noise
 #### Outdoor Option - to update
 #### Amplifier Optional - to update
 
-### Configuration Settings - to update
+### Software Configuration Settings - to update
 #### Reconfirm - to update
 configuration settings are as intended for the tower signal you are trying to use.  Confirm Center Hz, Lat, Long, and Altitude are all correctly set.
 #### Reference Gain Reduction - to update
