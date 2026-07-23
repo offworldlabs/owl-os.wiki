@@ -18,7 +18,7 @@ Use this information to just purely check the different signals you could use as
 ### Find Theoretical Best Signals
 1. Go to https://towers.retina.fm/, Use My Location, and make sure the correct Data Source is selected
 
-<img width="1319" height="650" alt="image" src="https://github.com/user-attachments/assets/5dc06d81-d756-4c4d-8558-cbff48b937ae" />
+<img width="1319" height="600" alt="image" src="https://github.com/user-attachments/assets/5dc06d81-d756-4c4d-8558-cbff48b937ae" />
 
 2. Take note of which systems are rated as Ideal (if none, then use Good).  Prioritize VHF and then UHF.  Save the Callsign, Lat, Long, Altitude, Hz, and expected Rx Power.  It's recommended you save the output of the file somewhere accessible later like in a .txt file, one note, or excel
 
