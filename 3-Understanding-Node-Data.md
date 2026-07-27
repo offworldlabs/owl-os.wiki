@@ -18,11 +18,11 @@ The output of those differences in phase detection are shown in the Passive Rada
 ## Radar and 10s Max Hold
 The Passive Radar live data output plot is an instantaneous snapshot of the different reflections received compared to the baseline pilot signal:
 
-<img width="1901" height="910" alt="image" src="https://github.com/user-attachments/assets/49eab71b-a78c-4a21-ab4f-d469e7a327a4" />
+<img width="1901" height="800" alt="image" src="https://github.com/user-attachments/assets/49eab71b-a78c-4a21-ab4f-d469e7a327a4" />
 
 
 
-<img width="1904" height="864" alt="image" src="https://github.com/user-attachments/assets/0c024eec-bfbe-4a29-9cc9-9ace660db63f" />
+<img width="1904" height="800" alt="image" src="https://github.com/user-attachments/assets/0c024eec-bfbe-4a29-9cc9-9ace660db63f" />
 
 
 ## ADSB
