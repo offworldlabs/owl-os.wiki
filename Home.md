@@ -14,7 +14,7 @@ Note it will be more expensive purchasing them individually than through Offworl
 
 [Bill of Materials (BOM)](https://github.com/offworldlabs/owl-os/wiki/2-Bill-of-Materials)
 
-[Understanding Node Data]()
+[Understanding Node Data](https://github.com/offworldlabs/owl-os/wiki/3-Understanding-Node-Data)
 
 [Troubleshooting and Tuning Guide](https://github.com/offworldlabs/owl-os/wiki/4-Troubleshooting-and-Tuning)
 
