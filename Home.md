@@ -12,6 +12,8 @@ Note it will be more expensive purchasing them individually than through Offworl
 
 [Purchase, Install, and Configuration Guide](https://github.com/offworldlabs/owl-os/wiki/1-Purchase,-Install,-and-Configuration-Guide)
 
+[Bill of Materials (BOM)](https://github.com/offworldlabs/owl-os/wiki/2-Bill-of-Materials)
+
 [Understanding Node Data]()
 
 [Troubleshooting and Tuning Guide](https://github.com/offworldlabs/owl-os/wiki/3-Troubleshooting-and-Tuning)
