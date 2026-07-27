@@ -16,7 +16,7 @@ Note it will be more expensive purchasing them individually than through Offworl
 
 [Understanding Node Data]()
 
-[Troubleshooting and Tuning Guide](https://github.com/offworldlabs/owl-os/wiki/3-Troubleshooting-and-Tuning)
+[Troubleshooting and Tuning Guide](https://github.com/offworldlabs/owl-os/wiki/4-Troubleshooting-and-Tuning)
 
 Node Data Deep Dive
 
