@@ -18,8 +18,6 @@ Note it will be more expensive purchasing them individually than through Offworl
 
 [Troubleshooting and Tuning Guide](https://github.com/offworldlabs/owl-os/wiki/4-Troubleshooting-and-Tuning)
 
-Node Data Deep Dive
-
 Server Data
 
 [Flashing the OS on your own memory card](https://github.com/offworldlabs/owl-os/wiki/10-OWL-OS-microSD-Card-Imaging)
