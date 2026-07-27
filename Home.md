@@ -20,4 +20,4 @@ Note it will be more expensive purchasing them individually than through Offworl
 
 Server Data
 
-[Flashing the OS on your own memory card](https://github.com/offworldlabs/owl-os/wiki/10-OWL-OS-microSD-Card-Imaging)
+[Flashing the OS on your own memory card](https://github.com/offworldlabs/owl-os/wiki/9-OWL-OS-microSD-Card-Imaging)
