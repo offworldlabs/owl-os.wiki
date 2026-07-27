@@ -22,4 +22,4 @@ Node Data Deep Dive
 
 Server Data
 
-[Flashing the OS on your own memory card](https://github.com/offworldlabs/owl-os/wiki/4-OWL-OS-microSD-Card-Imaging)
+[Flashing the OS on your own memory card](https://github.com/offworldlabs/owl-os/wiki/10-OWL-OS-microSD-Card-Imaging)
