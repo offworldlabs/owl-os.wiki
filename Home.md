@@ -10,14 +10,16 @@ Note it will be more expensive purchasing them individually than through Offworl
 
 ## Guides
 
-[Purchase, Install, and Configuration Guide](https://github.com/offworldlabs/owl-os/wiki/1-Purchase,-Install,-and-Configuration-Guide)
+* [Purchase, Install, and Configuration Guide](https://github.com/offworldlabs/owl-os/wiki/1-Purchase,-Install,-and-Configuration-Guide)
 
-[Bill of Materials (BOM)](https://github.com/offworldlabs/owl-os/wiki/2-Bill-of-Materials)
+* [Bill of Materials (BOM)](https://github.com/offworldlabs/owl-os/wiki/2-Bill-of-Materials)
 
-[Understanding Node Data](https://github.com/offworldlabs/owl-os/wiki/3-Understanding-Node-Data)
+* [Understanding Node Data](https://github.com/offworldlabs/owl-os/wiki/3-Understanding-Node-Data)
 
-[Troubleshooting and Tuning Guide](https://github.com/offworldlabs/owl-os/wiki/4-Troubleshooting-and-Tuning)
+* [Troubleshooting and Tuning Guide](https://github.com/offworldlabs/owl-os/wiki/4-Troubleshooting-and-Tuning)
 
-Server Data
+* [Known Issues](https://github.com/offworldlabs/owl-os/wiki/4-Troubleshooting-and-Tuning)
 
-[Flashing the OS on your own memory card](https://github.com/offworldlabs/owl-os/wiki/9-OWL-OS-microSD-Card-Imaging)
+* Server Data
+
+* [Flashing the OS on your own memory card](https://github.com/offworldlabs/owl-os/wiki/9-OWL-OS-microSD-Card-Imaging)
