@@ -26,23 +26,23 @@ The Passive Radar live data output plot is an instantaneous snapshot of the diff
 
 So if you are using a 200MHz signal the phase shift will be calculated up to 200MHz +/-300Hz, in other words an instantaneous point on a graph it could be at a phase shift of 200,000,084Hz and a range of 10km in the sky which is then plotted on the graph
 
-<img width="1368" height="706" alt="image" src="https://github.com/user-attachments/assets/5a816d80-3382-4481-a203-e8f73e10754d" />
+<img width="1368" height="500" alt="image" src="https://github.com/user-attachments/assets/5a816d80-3382-4481-a203-e8f73e10754d" />
 
 Then to step up the visualization we don't just want an instantaneous point in time, but a 10s interval of detections received to understand the flight path of an object.  This is what a 10s max hold plot gives you a picture of.
 
-<img width="1369" height="635" alt="image" src="https://github.com/user-attachments/assets/ac2b1825-67cc-410c-91b5-a722900e4f58" />
+<img width="1369" height="500" alt="image" src="https://github.com/user-attachments/assets/ac2b1825-67cc-410c-91b5-a722900e4f58" />
 
 Imagine a plane flying by you close to the ground, as it's coming at you you hear it's Hz louder due to the compression of the sound wave which would put the plot of the plane in the +half of the doppler map.  At some point it flies by you at the closest point of approach (CPA) it will fly by you which is when the track then crosses the 0Hz axis.  Then as it's flying away you hear the sound switch to a lower and lower sound frequency as the wave is elongated which puts it in the lower half of the Hz plot.
 
-<img width="1298" height="618" alt="image" src="https://github.com/user-attachments/assets/de7f2e73-4ae6-4aab-b3f7-efd871adab89" />
+<img width="1298" height="500" alt="image" src="https://github.com/user-attachments/assets/de7f2e73-4ae6-4aab-b3f7-efd871adab89" />
 
 One issue you run into with a bistatic passive radar system is that it does not tell you the location of the plane on a map, only the range and speed so when you see a detection, it could be at any any range on a circumference around your node location.
 
-<img width="1305" height="632" alt="image" src="https://github.com/user-attachments/assets/77b8bf35-4ee0-4154-9d47-0663c9382554" />
+<img width="1305" height="500" alt="image" src="https://github.com/user-attachments/assets/77b8bf35-4ee0-4154-9d47-0663c9382554" />
 
 In reality your antenna is probably directional and has a certain cone of detection so we don't have to worry about the whole radius around your location but we currently don't account for which direction your antenna is facing as well as there is still a question of where within that antenna radius the object is.
 
-<img width="1290" height="612" alt="image" src="https://github.com/user-attachments/assets/dcb6393e-5b2b-4e93-bca2-679a9631d847" />
+<img width="1290" height="500" alt="image" src="https://github.com/user-attachments/assets/dcb6393e-5b2b-4e93-bca2-679a9631d847" />
 
 There are a couple ways we overcome this issue:
 1.  ADS-B
@@ -52,7 +52,7 @@ There are a couple ways we overcome this issue:
 ## ADS-B
 Automatic Dependent Surveillance-Broadcast (ADSB) is a set of data continuously being updated to give you live information on what government approved objects are in your sky.  We use ADSB as a source of truth to compare the objects we are detecting vs the objects currently passing overhead
 
-<img width="1163" height="614" alt="image" src="https://github.com/user-attachments/assets/71951bb3-dbd3-4043-b2d2-4a3773817c52" />
+<img width="1163" height="500" alt="image" src="https://github.com/user-attachments/assets/71951bb3-dbd3-4043-b2d2-4a3773817c52" />
 
 A better tuned system will be more accurate and have closer overlap with ADSB for correlation:
 
