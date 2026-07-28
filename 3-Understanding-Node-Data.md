@@ -32,7 +32,7 @@ Then to step up the visualization we don't just want an instantaneous point in t
 
 <img width="1369" height="500" alt="image" src="https://github.com/user-attachments/assets/ac2b1825-67cc-410c-91b5-a722900e4f58" />
 
-Imagine a plane flying by you close to the ground, as it's coming at you you hear it's Hz louder due to the compression of the sound wave which would put the plot of the plane in the +half of the doppler map.  At some point it flies by you at the closest point of approach (CPA) it will fly by you which is when the track then crosses the 0Hz axis.  Then as it's flying away you hear the sound switch to a lower and lower sound frequency as the wave is elongated which puts it in the lower half of the Hz plot.
+Imagine [a car driving by you](https://www.youtube.com/watch?v=P8wx2ckyENk), as it's coming at you you hear its horn at a higher pitch due to the compression of the sound wave which would puts the plot of the car in the 0 to +300 upper half of the doppler map.  At some point it drives by you at the closest point of approach (CPA) which is when the track then crosses the 0Hz x axis.  Then as it's driving away you hear the sound switch to a lower frequency as the wave is elongated which puts it in the 0 to -300 lower half of the doppler map.
 
 <img width="1298" height="400" alt="image" src="https://github.com/user-attachments/assets/de7f2e73-4ae6-4aab-b3f7-efd871adab89" />
 
