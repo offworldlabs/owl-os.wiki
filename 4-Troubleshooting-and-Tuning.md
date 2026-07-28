@@ -62,6 +62,7 @@ Use the [FCC DTV tower finder](https://www.fcc.gov/media/engineering/dtvmaps) to
 Use [FCCInfo](https://www.fccinfo.com/cmdpro.php?New=New+Search) to determine antenna direction. It shows the transmitter's antenna power direction, which can greatly affect how much power is sent your way — either for your reference or for the target area.
  
 <img width="416" height="372" alt="image" src="https://github.com/user-attachments/assets/9d9c98f9-f7f3-4d46-b85e-4502f98906c1" />
+
 #### VHF, UHF, FM Reflectivity
 VHF and FM (FM ~100 MHz and VHF ~200 MHz, wavelengths of ~1.5–3 m) diffract around and penetrate obstacles well, so they bend past buildings and pass through trees with little loss, and they refract/duct through the atmosphere to reach well beyond line-of-sight — but their long wavelength reflects only weakly off small or building-sized structures.
  
@@ -116,26 +117,33 @@ Depending on where the antenna is and which direction it is facing, it will affe
 In the case of living on the edge of the antenna's signal, there is likely a single area of strongest reflections. As mentioned above, draw an imaginary line perpendicular to the baseline and find where it lines up best with the azimuth of the signal; this will likely be your area of strongest reflection reception.
  
 <img width="1174" height="650" alt="image" src="https://github.com/user-attachments/assets/76f0fe3c-8014-4375-88b1-a72f098dbe55" />
+
 Your antennas would probably need to look something like this:
  
 <img width="773" height="741" alt="image" src="https://github.com/user-attachments/assets/3f9786aa-e551-4a9f-8163-d2252312554d" />
+
 **Example 2**
  
 If your node is directly in the path of the transmitter azimuth, you likely have two strong areas of reflection you can use. Just make sure not to point your surveillance antenna toward the transmitter itself, as it will interfere with your target signals.
  
 <img width="1263" height="751" alt="image" src="https://github.com/user-attachments/assets/7148c070-db31-4b79-a194-104a234afa25" />
+
 **Example 3**
  
 Living on the side away from the antenna azimuth, you likely still have two points to choose from, but they will be weaker than if the node were within the area of signal transmission.
  
 <img width="1286" height="722" alt="image" src="https://github.com/user-attachments/assets/6961b04a-b722-427f-9fca-93d71ceffc1e" />
+
+
 It is also best to point your surveillance antenna away from the transmitting station as much as possible, as most antennas attenuate signal from the rear and increase gain from the front; this helps separate the target's signal power from the originally transmitted signal. This means there can be some tradeoff between pointing toward the perpendicular of the baseline vs. pointing away from the transmitting signal — it takes experimenting to find the best SNR.
  
 <img width="788" height="743" alt="image" src="https://github.com/user-attachments/assets/ecad2294-3cfa-486b-8c4c-e288a1c97223" />
+
 #### Antenna Polarization
 Your local tower will also have a polarization associated with it; you should try to match your reference antenna to the transmitting tower's polarization.
  
 <img width="1028" height="513" alt="image" src="https://github.com/user-attachments/assets/2702e349-27bf-4c76-ab48-b0d3fda456d7" />
+
 Rotate the surveillance antenna through vertical, horizontal, and several slant angles, logging the DPI ridge level at each while watching target returns. Since the Tx is likely vertical, full cross-pol (horizontal) suppresses DPI most but also kills target signal — so the best setting is usually a slant compromise, not a clean 90°, where the DPI ridge bottoms out without gutting sensitivity.
  
 #### Cabling Length and Losses — to update
