@@ -894,7 +894,7 @@ Raspberry Pi Case & Power Supply | Housing & Power | REQUIRED | PROVIDED | [Avai
 SDRplay RSPduo | Signal Measurement | REQUIRED | PROVIDED | [Available from Manufacturer worldwide](https://www.sdrplay.uk/purchase/index.php)
 USB A to B | Connects Pi to RSPduo | REQUIRED | PROVIDED | [Available at Digikey worldwide](https://www.digikey.com/en/products/detail/assmann-wsw-components/AK672-2-1/930247)
 Telescoping Antenna | Initial Categorization | OPTIONAL | NOT | [Available here](https://a.co/d/0hYprLRZ)
-Surveillance Antenna | Sensing Airborne Objects | REQUIRED | NOT | [Recommendations here](https://github.com/offworldlabs/owl-os/wiki/4-Troubleshooting-and-Tuning#hardware-setup)
+Surveillance Antenna | Sensing Airborne Objects | REQUIRED | NOT | [Recommendations here](https://github.com/offworldlabs/owl-os/wiki/4-Troubleshooting-and-Tuning#chosen-reference-and-surveillance-antennas)
 Reference Antenna | Comparing reflected signals to original signal | REQUIRED | NOT
 Coax Cables | RG6 can work, low loss cables like RG11 recommended. | OPTIONAL | NOT
 Coax Grounding Block | For lightning   arresting if mounting your antenna in place it could be struck by lightning | RECOMMENDED | NOT
