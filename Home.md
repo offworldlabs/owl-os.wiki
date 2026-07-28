@@ -18,7 +18,7 @@ Note it will be more expensive purchasing them individually than through Offworl
 
 * [Troubleshooting and Tuning Guide](https://github.com/offworldlabs/owl-os/wiki/4-Troubleshooting-and-Tuning)
 
-* [Known Issues](https://github.com/offworldlabs/owl-os/wiki/4-Troubleshooting-and-Tuning)
+* [Known Issues](https://github.com/offworldlabs/owl-os/wiki/5-Known-Issues)
 
 * Server Data
 
