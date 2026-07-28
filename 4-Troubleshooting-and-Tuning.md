@@ -92,14 +92,27 @@ Weather barely affects passive bistatic radar at FM/VHF/UHF: rain, snow, and clo
  
 ### Hardware Setup
 #### Chosen Reference and Surveillance Antennas
-Within the possible options of antennas that could pick up the frequency you are interested in, there are many varieties, some better than others depending on your situation:
- 
-* [Telescopic Antenna](https://www.amazon.com/sspa/click?ie=UTF8&spc=MTo2MzEyNzM2OTIwNjA2ODY3OjE3ODQ2NTYzNDA6c3BfbXRmOjIwMDA4OTY1NDY4MDE1MTo6MDo6&url=%2FPOBADY-Sections-Telescopic-Connector-Replacement%2Fdp%2FB09BVNK7WV%2Fref%3Dsr_1_9_sspa%3Fcrid%3D1AU1COCHW5DZM%26dib%3DeyJ2IjoiMSJ9.cnxGRTSqp2_xyrZT9aey7IU1QKqW7CzaDBlru8zgRtnRWKLkvXIkFNXjjJABQN3IDFPA4S4w9QRfhEXBaMuJwepA6Zzp-P1_dIloKjPGMK9xwi6vQfsgWdN4Yen2TJyHpXlYRM17sJEq6izyXtcJ9NaEvXuCJKYLfWciEz-XSBEUNF5gi5qU4oB7_ywWozt0ry-UsV-0BqUfjOCAHrkAp-9a51KTyfq9dRjugS-tTF4.hqooXifHdkXMRRNyy7XDv0V3wmOr2nhNGmjeLXfXVHI%26dib_tag%3Dse%26keywords%3Dadjustable%2Bantenna%26qid%3D1784656340%26sprefix%3Dadjustable%2Bantenna%252Caps%252C162%26sr%3D8-9-spons%26sp_csd%3Dd2lkZ2V0TmFtZT1zcF9tdGY%26psc%3D1) — very cheap, close range, very wide view, single-band
-* [TV Antenna 1](https://www.newark.com/multicomp-pro/mp011355/tv-antenna-uhf-vhf-470-862mhz/dp/67AK8810) — cheap, close range, dual-band, wide view
-* [TV Antenna 2](https://www.newark.com/stellar-labs/30-2440/vhf-uhf-hdtv-60-mile-fringe-yagi/dp/88W2140) — dual-band, middle cost, middle everything, narrowest beamwidth
-* [TV Antenna 3](https://www.newark.com/multicomp-pro/mp008588/tv-antenna-vhf-uhf-1-31m-length/dp/72AJ8358) — dual-band, longer distance, built-in amplifier, narrow
-There are also antennas that specialize in receiving only VHF or only UHF, but getting one capable of both VHF and UHF is recommended to give you more versatility when finding a tower.
- 
+Within the possible options of antennas that could pick up the frequency you are interested in, there are many varieties, some better than others depending on your situation. 
+
+A combo VHF/UHF antenna gives you more flexibility in tower choices but is not going to be as clean a signal. If you are sure of your best tower to use commit to that specific tower and frequency, a dedicated single-band antenna matched to it gives you more gain and a cleaner beam with better rear rejection which helps pull weak targets out of the noise and null out direct-path interference from the tower behind you.
+
+**Telescoping Antennas**
+Can be used to figure out what signals are best being received before you commit to an antenna.  Also can be used for reference if the signal is really strong.
+ * [Telescopic Antenna](https://www.amazon.com/sspa/click?ie=UTF8&spc=MTo2MzEyNzM2OTIwNjA2ODY3OjE3ODQ2NTYzNDA6c3BfbXRmOjIwMDA4OTY1NDY4MDE1MTo6MDo6&url=%2FPOBADY-Sections-Telescopic-Connector-Replacement%2Fdp%2FB09BVNK7WV%2Fref%3Dsr_1_9_sspa%3Fcrid%3D1AU1COCHW5DZM%26dib%3DeyJ2IjoiMSJ9.cnxGRTSqp2_xyrZT9aey7IU1QKqW7CzaDBlru8zgRtnRWKLkvXIkFNXjjJABQN3IDFPA4S4w9QRfhEXBaMuJwepA6Zzp-P1_dIloKjPGMK9xwi6vQfsgWdN4Yen2TJyHpXlYRM17sJEq6izyXtcJ9NaEvXuCJKYLfWciEz-XSBEUNF5gi5qU4oB7_ywWozt0ry-UsV-0BqUfjOCAHrkAp-9a51KTyfq9dRjugS-tTF4.hqooXifHdkXMRRNyy7XDv0V3wmOr2nhNGmjeLXfXVHI%26dib_tag%3Dse%26keywords%3Dadjustable%2Bantenna%26qid%3D1784656340%26sprefix%3Dadjustable%2Bantenna%252Caps%252C162%26sr%3D8-9-spons%26sp_csd%3Dd2lkZ2V0TmFtZT1zcF9tdGY%26psc%3D1) — very cheap, close range, very wide view, single-band
+
+**VHF Antennas**
+If a tower is close enough to you with enough power this is the preferred choice
+* [VHF Antenna 1](https://www.newark.com/stellar-labs/30-2476/deep-fringe-directional-antenna/dp/71Y5462)
+* [VHF Antenna 2](https://www.solidsignal.com/Televes-High-VHF-Antenna-106501)
+
+**UHF Antennas**
+* [UHF Antenna 1](https://summitsource.com/lava-a230-outdoor-hdtv-antenna-uhf-high-gain-18-db-swr-ya-gi-designed-high-performance-hdtv-terrestrial-heavy-duty-outdoor-antenna-for-digital-local-tv-reception-aerial-system-red-zone-part-a230/)
+* [UHF Antenna 2](https://www.nesselectronics.com/products/antennas-direct-91xg-uhf-only-antenna-ch-14-50-93?srsltid=AfmBOoqFtSbmewGyD4ntBsUX4Gy60IXS2Jfxx7yPQWkH2EEZZ1oT6CH9)
+
+**VHF/UHF Combo Antennas**
+* [Combo Antenna 1](https://www.newark.com/multicomp-pro/mp011355/tv-antenna-uhf-vhf-470-862mhz/dp/67AK8810)
+* [Combo Antenna 2](https://www.newark.com/stellar-labs/30-2440/vhf-uhf-hdtv-60-mile-fringe-yagi/dp/88W2140) 
+
 #### Antenna Height
 Mounting antennas as high as possible extends your radio horizon and gives a clearer line of sight over houses, trees, and terrain that would otherwise block or shadow both the transmitter signal and target returns. Height also lifts the antenna above nearby ground clutter and surface-level multipath, improving your signal-to-clutter ratio and letting you detect lower and more distant targets.
  
