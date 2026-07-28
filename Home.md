@@ -1,6 +1,6 @@
 ## Welcome
 
-Welcome to the RETINA wiki!  If you’re reading this and you've already bought the kit, Congratulations, thank you for contributing to science!
+Welcome to the RETINA wiki!  If you’re reading this and you've already bought the kit, congratulations, thank you for contributing to science!
 
 If you have not yet purchased the system, you you can do so here: [Offworld Labs Purchase Page](https://retina.fm/) or buy components individually from the [Bill of Materials (BOM)](https://github.com/offworldlabs/owl-os/wiki/2-Bill-of-Materials). 
 
