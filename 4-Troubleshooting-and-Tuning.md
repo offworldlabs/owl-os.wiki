@@ -135,7 +135,7 @@ In the case of living on the edge of the antenna's signal, there is likely a sin
 
 Your antennas would probably need to look something like this:
  
-<img width="773" height="600" alt="image" src="https://github.com/user-attachments/assets/3f9786aa-e551-4a9f-8163-d2252312554d" />
+<img width="773" height="550" alt="image" src="https://github.com/user-attachments/assets/3f9786aa-e551-4a9f-8163-d2252312554d" />
 
 **Example 2**
  
@@ -152,7 +152,7 @@ Living on the side away from the antenna azimuth, you likely still have two poin
 
 It is also best to point your surveillance antenna away from the transmitting station as much as possible, as most antennas attenuate signal from the rear and increase gain from the front; this helps separate the target's signal power from the originally transmitted signal. This means there can be some tradeoff between pointing toward the perpendicular of the baseline vs. pointing away from the transmitting signal — it takes experimenting to find the best SNR.
  
-<img width="788" height="600" alt="image" src="https://github.com/user-attachments/assets/ecad2294-3cfa-486b-8c4c-e288a1c97223" />
+<img width="788" height="550" alt="image" src="https://github.com/user-attachments/assets/ecad2294-3cfa-486b-8c4c-e288a1c97223" />
 
 #### Antenna Polarization
 Your local tower will also have a polarization associated with it; you should try to match your reference antenna to the transmitting tower's polarization.
