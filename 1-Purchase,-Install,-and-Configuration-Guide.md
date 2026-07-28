@@ -88,23 +88,23 @@ Once the Raspberry Pi is powered on and all of the components plugged in success
 Congratulations, if you've made it this far you are all done and your system is now capturing data!  Your data will be captured and uploaded to the offworld labs servers and made publicly available each day for anyone to post-process.  Here are some other helpful tips to help you monitor your system:
 
 ### Monitoring Real Time Data
-To monitor the system and the data it is picking up:
-* Go to the Home dashboard.  Once configuration is complete owl.local becomes a small dashboard to work from.
-* Click the Passive Radar button for you to see the real time data coming in
-* From the Passive Radar screen at the top right you can also click the Controller button to access other data captured so far.  
+To monitor the system and the data it is picking up go to your node dashboard at owl.local
+
+The data being collected is explained more in depth [here](https://github.com/offworldlabs/owl-os/wiki/3-Understanding-Node-Data)
 
 ### Validating Your Data
 To validate if you are capturing aerial phenomena above you like planes you will need to open up 2 screens side by side:
 * Open up the Max-hold map from the controller screens
 * Navigate another tab to your home owl.local page and open up the ADS-B Map of your area
-Confirm that, when a plane flies by at a certain distance, you then see an expected track on the max hold table at the same distance and time 
+* Confirm that when a plane flies by at a certain distance, you then see an expected track on the max hold table at the same distance and time 
+You can also let the system run for 4 hours, take a screenshot of the tracker view, and then compare it to a different setup tracker view
 
-### Experimenting with Other Towers & Hz
+### Experimenting with Other Towers & Frequencies
 You can always experiment with different Frequencies and this is actually encouraged.  The VHF tower 30 miles away may perform worse than an FM station 10 miles away, it all depends on your situation and setup.  To compare performance you have two options:
 1. Compare frequencies and pilot signals you are receiving using SDRconnect mode and manually check different frequencies and gains. Follow the SDRconnect Mode section walk through [here](https://github.com/offworldlabs/owl-os/wiki/3-Signal-Investigation)
 1. Use the Validating Your Data method described above to compare different performances and see how far out you can capture real data
 
-### Data
+### Server Data
 All data is made publicly available here: https://dash.retina.fm/
 Navigate to the Data Explorer tab on the left and you will see all the data available for that day from every node
 
