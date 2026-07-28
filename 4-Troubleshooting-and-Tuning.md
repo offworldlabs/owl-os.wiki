@@ -176,18 +176,27 @@ Your local tower will also have a polarization associated with it; you should tr
 
 Rotate the surveillance antenna through vertical, horizontal, and several slant angles, logging the DPI ridge level at each while watching target returns. Since the Tx is likely vertical, full cross-pol (horizontal) suppresses DPI most but also kills target signal — so the best setting is usually a slant compromise, not a clean 90°, where the DPI ridge bottoms out without gutting sensitivity.
  
-#### Cabling Length and Losses — to update
-Cable Type RG6 vs RG11
-Ferrite Noise
+#### Cable, Length, and Losses
+To reduce noise in your cable set up there are a couple of recommendations:
+* You can use whatever cable you choose to run to antennas, but it is recommended you use low loss cabling.  In the case of Coax RG6 is usable but will have loss compared to RG11.
+* It is also very important to reduce the length of your antenna cables as much as possible to reduce signal attenuation. Keep the distance from the SDR to your antenna as tight as possible.
+* Use ferrites or a balun on both ends of the cable to reduce [common mode noise](https://en.wikipedia.org/wiki/Common-mode_signal)
  
-#### Outdoor Option — to update
+Ferrite
+<img width="452" height="539" alt="image" src="https://github.com/user-attachments/assets/dd143a35-7b2e-4d69-b5ca-d052cb28534e" />
+
+Balun
+<img width="610" height="517" alt="image" src="https://github.com/user-attachments/assets/df522bc4-52d2-4506-949c-ee07f8b44a26" />
+
+#### Outdoor Option
+The system can also be mounted outdoors to help further reduce coax length by mounting the system as close to the antenna as possible. You will need to drill holes for the 2 antenna cables as well as the power cable. 
+* If you plan on connecting your system over Wifi make sure the box is at least partially plastic so that wifi signals can penetrate.  
+* You can also use Power over Ethernet (PoE) with a full metal box, but you will still need a PoE adapter for your Pi as well as from a power source.  This is currently an untested option so please proceed with caution.
  
-#### Amplifier Optional — to update
+#### Amplifier
+In certain cases if you are still getting a weak signal an amplifier is an optional addition for your system.  If your cable run is too lossy or your incoming signal is too weak this is an option, but it is best to exhaust the many other options listed on this page before doing this as we have not identified amplifiers that have been very helpful for this project yet.
  
-### Software Configuration Settings — to update
-#### Reconfirm — to update
-Configuration settings are as intended for the tower signal you are trying to use. Confirm center frequency, Lat, Long, and Altitude are all correctly set.
- 
+### Software Configuration Settings
 #### Reference Gain Reduction — to update
  
 #### Surveillance Gain Reduction — to update
