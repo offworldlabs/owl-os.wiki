@@ -113,5 +113,6 @@ We will define a wiki on data, it's format, and how to interpret it in a new pag
 ## Issues
 If you run into issues with your system or downloading data:
 * Troubleshooting steps can be found [here](https://github.com/offworldlabs/owl-os/wiki/3-Signal-Investigation)
+* There is a list of known issues [here](https://github.com/offworldlabs/owl-os/wiki/5-Known-Issues)
 * Or if you still have questions or issues please reach out to [info@offworldlabs.com](mailto:info@offworldlabs.com)
 
