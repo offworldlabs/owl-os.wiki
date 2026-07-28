@@ -13,7 +13,7 @@ What is bistatic radar? Hopefully you have read some of the basics from [our web
 
 <img width="455" height="413" alt="image" src="https://github.com/user-attachments/assets/a41f6e98-022c-4bab-ad82-f717ff5b3ed6" />
 
-You have chosen an antenna and frequency for your node to use to detect ariel phenomena.  To detect an object in the sky your reference antenna detects the baseline pilot signal and then compares it to the surveillance antenna picking up any reflections of that original signal off of nearby objects which will have a slight difference in phase due to the [Doppler Effect](https://www.youtube.com/watch?v=Ur3F-JLdq_Q).  We can then calculate relative distance based on the phase difference being seen.
+Hopefully you have chosen an antenna and frequency such that your system is now able to detect signatures in the sky.  To detect an object in the sky your reference antenna detects the baseline pilot signal and then compares it to the surveillance antenna picking up any reflections of that original signal off of nearby objects which will have a slight difference in phase due to the [Doppler Effect](https://www.youtube.com/watch?v=Ur3F-JLdq_Q).  We can then calculate relative distance based on the phase difference being seen.
 
 Phase shift example:
 
