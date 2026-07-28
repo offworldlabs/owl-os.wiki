@@ -43,7 +43,9 @@ To first find strong signals in your area that could be usable, you will want to
 <img width="1154" height="536" alt="image" src="https://github.com/user-attachments/assets/a825d9c7-615d-4f97-8984-768e9222ee6f" />
 3. You may need to adjust your system in different ways to improve the reception of the pilot signal, then recheck it — moving an antenna or cable even a small amount can cause surprising increases or decreases in signal quality. Factors that may improve your signal quality are listed in the next sections. Ideally we are looking for a strong pilot signal that stands at least >10 dB above the noise; a great SNR will be >30 dB above.
 4. If you have tried as much as you can and it still does not give you a good pilot signal, unfortunately you may not be able to use it. Sometimes weird nulls occur even with the best signals.
+
 ## Factors Affecting Signal
+
 ### Signal Physics
 This is a great introduction for those who want to deep-dive the basics of radar: [Video Introductory Series](https://www.youtube.com/watch?v=R70ysC8nWoI&list=PLTJdoUbywVaqtAXGpYdIpRsHBnEhpHe8K&index=2). It introduces the basic physics of radar and the wave equation:
  
