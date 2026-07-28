@@ -34,7 +34,7 @@ Then to step up the visualization we don't just want an instantaneous point in t
 
 Imagine [a car driving by you](https://www.youtube.com/watch?v=P8wx2ckyENk), as it's coming at you you hear its horn at a higher pitch due to the compression of the sound wave which would puts the plot of the car in the 0 to +300 upper half of the doppler map.  At some point it drives by you at the closest point of approach (CPA) which is when the track then crosses the 0Hz x axis.  Then as it's driving away you hear the sound switch to a lower frequency as the wave is elongated which puts it in the 0 to -300 lower half of the doppler map.
 
-<img width="1298" height="400" alt="image" src="https://github.com/user-attachments/assets/de7f2e73-4ae6-4aab-b3f7-efd871adab89" />
+<img width="1283" height="400" alt="image" src="https://github.com/user-attachments/assets/b69af58c-1ab0-4f7b-86d5-d60bfdaea87b" />
 
 One issue you run into with a bistatic passive radar system is that it does not tell you the location of the plane on a map, only the range and speed so when you see a detection, it could be at any any range on a circumference around your node location.
 
