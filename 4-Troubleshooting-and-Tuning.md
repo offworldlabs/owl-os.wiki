@@ -179,9 +179,11 @@ To reduce noise in your cable set up there are a couple of recommendations:
 * Use ferrites or a balun on both ends of the cable to reduce [common mode noise](https://en.wikipedia.org/wiki/Common-mode_signal)
  
 Ferrite
+
 <img width="452" height="539" alt="image" src="https://github.com/user-attachments/assets/dd143a35-7b2e-4d69-b5ca-d052cb28534e" />
 
 Balun
+
 <img width="610" height="517" alt="image" src="https://github.com/user-attachments/assets/df522bc4-52d2-4506-949c-ee07f8b44a26" />
 
 #### Outdoor Option
@@ -201,9 +203,8 @@ In certain cases if you are still getting a weak signal an amplifier is an optio
  
 ## Comparing Trace Results — to expand section
 Once you have confirmed signals you know are viable for use, you will probably need to do some A/B testing. For each frequency you are interested in, you will need to set up your hardware in the correct configuration to best receive the signal and detect anomalies (see the Hardware Setup section above for more on this), and set the correct configuration settings to measure it (see the Software Configuration section above for more).
- 
-To do this you will have to understand the data the node creates and what better vs. worse data will look like.
- 
-### Node Trace Data — to expand section
+  
+### Node Trace Data
+
 
 ### A/B Testing with Node Trace Data — to expand section
