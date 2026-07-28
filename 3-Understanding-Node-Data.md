@@ -40,7 +40,7 @@ One issue you run into with a bistatic passive radar system is that it does not 
 
 <img width="1305" height="400" alt="image" src="https://github.com/user-attachments/assets/77b8bf35-4ee0-4154-9d47-0663c9382554" />
 
-In reality your antenna is probably directional and has a certain cone of detection so we don't have to worry about the whole radius around your location but we currently don't account for which direction your antenna is facing as well as there is still a question of where within that antenna radius the object is.
+In reality your antenna is probably directional and has a certain cone of detection so we don't have to worry about the whole radius around your location.  Unfortunately we currently don't account for which direction your antenna is facing also even if we did there is still a question of where within that smaller radial area the object is.
 
 <img width="1290" height="400" alt="image" src="https://github.com/user-attachments/assets/dcb6393e-5b2b-4e93-bca2-679a9631d847" />
 
