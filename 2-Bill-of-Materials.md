@@ -889,12 +889,12 @@ word-wrap:break-word'>
 Device | Description | Required? | Provided with Offworld Labs Purchase | Link
 -- | -- | -- | -- | --
 Raspberry Pi (4GB RAM) | Main system processing | REQUIRED | PROVIDED | [Available worldwide](https://www.raspberrypi.com/products/raspberry-pi-5/)
-Raspberry Pi Case & Power Supply | Housing & Power | REQUIRED | PROVIDED | [available here](https://www.pishop.us/product/raspberry-pi-5-2gb/?searchid=0&search_query=Raspberry+Pi+5%2F2GB)
+Raspberry Pi Case & Power Supply | Housing & Power | REQUIRED | PROVIDED | [Available here](https://www.pishop.us/product/raspberry-pi-5-2gb/?searchid=0&search_query=Raspberry+Pi+5%2F2GB)
 64GB microSD SIM Card | Main system memory | REQUIRED | PROVIDED | [Sandisk Extreme](https://www.sandisk.com/products/memory-cards/microsd-cards/sandisk-extreme-uhs-i-microsd?sku=SDSQXAH-064G-GN6MA)
 SDRplay RSPduo | Signal Measurement | REQUIRED | PROVIDED | [Available from Manufacturer worldwide](https://www.sdrplay.uk/purchase/index.php)
 USB A to B | Connects Pi to RSPduo | REQUIRED | PROVIDED | [Available at Digikey worldwide](https://www.digikey.com/en/products/detail/assmann-wsw-components/AK672-2-1/930247)
-Telescoping Antenna | Initial Categorization | OPTIONAL | NOT | [available here](https://a.co/d/0hYprLRZ)
-Surveillance Antenna | Sensing Airborne Objects | REQUIRED | NOT | [recommendations here](https://github.com/offworldlabs/owl-os/wiki/4-Troubleshooting-and-Tuning#hardware-setup)
+Telescoping Antenna | Initial Categorization | OPTIONAL | NOT | [Available here](https://a.co/d/0hYprLRZ)
+Surveillance Antenna | Sensing Airborne Objects | REQUIRED | NOT | [Recommendations here](https://github.com/offworldlabs/owl-os/wiki/4-Troubleshooting-and-Tuning#hardware-setup)
 Reference Antenna | Comparing reflected signals to original signal | REQUIRED | NOT
 Coax Cables | RG6 can work, low loss cables like RG11 recommended. | OPTIONAL | NOT
 Coax Grounding Block | For lightning   arresting if mounting your antenna in place it could be struck by lightning | RECOMMENDED | NOT
