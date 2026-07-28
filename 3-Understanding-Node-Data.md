@@ -26,7 +26,7 @@ The Passive Radar live data output plot is an instantaneous snapshot of the diff
 
 So if you are using a 200MHz signal the phase shift will be calculated up to 200MHz +/-300Hz, in other words an instantaneous point on a graph it could be at a phase shift of 200,000,084Hz and a range of 10km in the sky which is then plotted on the graph
 
-<img width="1128" height="500" alt="image" src="https://github.com/user-attachments/assets/2196e2b0-3f3b-4723-ade3-ac369b77deb4" />
+<img width="1128" height="400" alt="image" src="https://github.com/user-attachments/assets/2196e2b0-3f3b-4723-ade3-ac369b77deb4" />
 
 Then to step up the visualization we don't just want an instantaneous point in time, but a 10s interval of detections received to understand the flight path of an object.  This is what a 10s max hold plot gives you a picture of.
 
