@@ -48,13 +48,13 @@ To first find strong signals in your area that could be usable, you will want to
 
 8. Click the two-gears icon at the top left and make sure the sample rate is set to 10 MSPS and that the gain is set generally in the middle for now.
 
-<img width="1153" height="596" alt="image" src="https://github.com/user-attachments/assets/f8735a51-6de5-4f6c-9809-8c06c7b2f731" />
+<img width="1153" height="500" alt="image" src="https://github.com/user-attachments/assets/f8735a51-6de5-4f6c-9809-8c06c7b2f731" />
 
 ### Expected Signals vs. Actual
 1. Open the reference channel (input 1) and center the display on one of the frequencies from the table you would like to test, making sure the red selected measurement point is also centered on it.
 2. A strongly received pilot signal will show up as a band roughly ±3 MHz wide (≈6 MHz total, the width of a TV channel) around the pilot frequency, rising above the noise.
 
-<img width="1154" height="536" alt="image" src="https://github.com/user-attachments/assets/a825d9c7-615d-4f97-8984-768e9222ee6f" />
+<img width="1154" height="450" alt="image" src="https://github.com/user-attachments/assets/a825d9c7-615d-4f97-8984-768e9222ee6f" />
 
 3. You may need to adjust your system in different ways to improve the reception of the pilot signal, then recheck it — moving an antenna or cable even a small amount can cause surprising increases or decreases in signal quality. Factors that may improve your signal quality are listed in the next sections. Ideally we are looking for a strong pilot signal that stands at least >10 dB above the noise; a great SNR will be >30 dB above.
 4. If you have tried as much as you can and it still does not give you a good pilot signal, unfortunately you may not be able to use it. Sometimes weird nulls occur even with the best signals.
@@ -131,28 +131,28 @@ Depending on where the antenna is and which direction it is facing, it will affe
  
 In the case of living on the edge of the antenna's signal, there is likely a single area of strongest reflections. As mentioned above, draw an imaginary line perpendicular to the baseline and find where it lines up best with the azimuth of the signal; this will likely be your area of strongest reflection reception.
  
-<img width="1174" height="650" alt="image" src="https://github.com/user-attachments/assets/76f0fe3c-8014-4375-88b1-a72f098dbe55" />
+<img width="1174" height="500" alt="image" src="https://github.com/user-attachments/assets/76f0fe3c-8014-4375-88b1-a72f098dbe55" />
 
 Your antennas would probably need to look something like this:
  
-<img width="773" height="741" alt="image" src="https://github.com/user-attachments/assets/3f9786aa-e551-4a9f-8163-d2252312554d" />
+<img width="773" height="600" alt="image" src="https://github.com/user-attachments/assets/3f9786aa-e551-4a9f-8163-d2252312554d" />
 
 **Example 2**
  
 If your node is directly in the path of the transmitter azimuth, you likely have two strong areas of reflection you can use. Just make sure not to point your surveillance antenna toward the transmitter itself, as it will interfere with your target signals.
  
-<img width="1263" height="751" alt="image" src="https://github.com/user-attachments/assets/7148c070-db31-4b79-a194-104a234afa25" />
+<img width="1263" height="600" alt="image" src="https://github.com/user-attachments/assets/7148c070-db31-4b79-a194-104a234afa25" />
 
 **Example 3**
  
 Living on the side away from the antenna azimuth, you likely still have two points to choose from, but they will be weaker than if the node were within the area of signal transmission.
  
-<img width="1286" height="722" alt="image" src="https://github.com/user-attachments/assets/6961b04a-b722-427f-9fca-93d71ceffc1e" />
+<img width="1286" height="600" alt="image" src="https://github.com/user-attachments/assets/6961b04a-b722-427f-9fca-93d71ceffc1e" />
 
 
 It is also best to point your surveillance antenna away from the transmitting station as much as possible, as most antennas attenuate signal from the rear and increase gain from the front; this helps separate the target's signal power from the originally transmitted signal. This means there can be some tradeoff between pointing toward the perpendicular of the baseline vs. pointing away from the transmitting signal — it takes experimenting to find the best SNR.
  
-<img width="788" height="743" alt="image" src="https://github.com/user-attachments/assets/ecad2294-3cfa-486b-8c4c-e288a1c97223" />
+<img width="788" height="600" alt="image" src="https://github.com/user-attachments/assets/ecad2294-3cfa-486b-8c4c-e288a1c97223" />
 
 #### Antenna Polarization
 Your local tower will also have a polarization associated with it; you should try to match your reference antenna to the transmitting tower's polarization.
