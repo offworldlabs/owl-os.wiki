@@ -9,7 +9,7 @@ Key Views:
 You can access all of these views from [your node](http://owl.local/)
 
 ## The Basics
-What is bistatic radar? Hopefully you have read some of the basics from [our website](https://retina.fm/), here is a basic image of what is happening:
+What is bistatic radar? Hopefully you have read some of the basics from [our website](https://retina.fm/), this image from our website shows a basic diagram of what is happening:
 
 <img width="455" height="413" alt="image" src="https://github.com/user-attachments/assets/a41f6e98-022c-4bab-ad82-f717ff5b3ed6" />
 
