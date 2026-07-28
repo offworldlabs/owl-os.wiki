@@ -194,11 +194,11 @@ Configuration settings are as intended for the tower signal you are trying to us
  
 #### Low Noise Amplifier State — to update
  
-<img width="861" height="870" alt="image" src="https://github.com/user-attachments/assets/e94799bc-01c6-439f-ab1c-0890e9f41a35" />
 ## Comparing Trace Results — to expand section
 Once you have confirmed signals you know are viable for use, you will probably need to do some A/B testing. For each frequency you are interested in, you will need to set up your hardware in the correct configuration to best receive the signal and detect anomalies (see the Hardware Setup section above for more on this), and set the correct configuration settings to measure it (see the Software Configuration section above for more).
  
 To do this you will have to understand the data the node creates and what better vs. worse data will look like.
  
 ### Node Trace Data — to expand section
+
 ### A/B Testing with Node Trace Data — to expand section
