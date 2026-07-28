@@ -52,11 +52,11 @@ There are a couple ways we overcome this issue:
 ## ADS-B
 Automatic Dependent Surveillance-Broadcast (ADSB) is a set of data continuously being updated to give you live information on what government approved objects are in your sky.  We use ADSB as a source of truth to compare the objects we are detecting vs the objects currently passing overhead
 
-<img width="1163" height="400" alt="image" src="https://github.com/user-attachments/assets/71951bb3-dbd3-4043-b2d2-4a3773817c52" />
+<img width="1163" height="500" alt="image" src="https://github.com/user-attachments/assets/71951bb3-dbd3-4043-b2d2-4a3773817c52" />
 
 A better tuned system will be more accurate and have closer overlap with ADSB for correlation:
 
-<img width="1077" height="500" alt="image" src="https://github.com/user-attachments/assets/daa4694f-9095-49d4-8174-8646f9bd6a6c" />
+<img width="1077" height="600" alt="image" src="https://github.com/user-attachments/assets/daa4694f-9095-49d4-8174-8646f9bd6a6c" />
 
 ## Triangulation
 
