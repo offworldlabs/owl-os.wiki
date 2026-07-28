@@ -50,7 +50,7 @@ There are a couple ways we overcome this issue:
 3.  Fleet Data
 
 ## ADS-B
-Automatic Dependent Surveillance-Broadcast (ADSB) is a set of data continuously being updated to give you live information on what government approved objects are in your sky.  We use ADSB as a source of truth to compare the objects we are detecting vs the objects currently passing overhead
+Automatic Dependent Surveillance-Broadcast (ADSB) is a set of data continuously being updated to give you live information on what government approved objects are in your sky.  We use ADSB as a source of truth to compare the objects we are detecting vs the objects currently passing overhead.
 
 <img width="1163" height="500" alt="image" src="https://github.com/user-attachments/assets/71951bb3-dbd3-4043-b2d2-4a3773817c52" />
 
@@ -58,11 +58,21 @@ A better tuned system will be more accurate and have closer overlap with ADSB fo
 
 <img width="1077" height="600" alt="image" src="https://github.com/user-attachments/assets/daa4694f-9095-49d4-8174-8646f9bd6a6c" />
 
-## Triangulation
+We can then subtract out the known planes flying by to know if it is more likely to be anomalous.  Note ADSB is not completely comprehensive, some military flights will not be shown. 
 
+## Triangulation With Multiple Nodes
+Another option to be able to detect true location in the sky relative to the observing node is by positioning two nodes near enough in direction on the property so detect the object.  These could be both on the property or a node on a neighbor's property a couple miles away.
 
-## Server Data
+If they both detect an object then there are two theoretical points where the plane could be.
 
+<img width="526" height="390" alt="image" src="https://github.com/user-attachments/assets/5fcf91ee-19ca-42f3-b3fe-4d47d5b9a510" />
+
+We are then able then able to do some math to interpolate which of the two points the plane is likely at.
+
+## Triangulation with Multiple Towers
+We also plan on supporting triangulation with a single surveillance antenna picking up multiple tower reflections to help triangulate.  This is not an option yet but be on the lookout for this in the future!
+
+<img width="928" height="628" alt="image" src="https://github.com/user-attachments/assets/72c9c06e-bc83-483b-a6f3-37e8e99cbc24" />
 
 ## Tracker Preview
 
