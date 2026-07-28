@@ -1,7 +1,7 @@
 ## Summary
 The goal of this page is to explain the type of data being collected on your node and how that correlates to real objects in the sky
 
-Key Views:
+**Key Views Discussed:**
 * Radar and 10s Max Hold
 * ADSB
 * Tracker Preview
