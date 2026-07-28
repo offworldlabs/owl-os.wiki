@@ -34,15 +34,15 @@ Then to step up the visualization we don't just want an instantaneous point in t
 
 Imagine a plane flying by you close to the ground, as it's coming at you you hear it's Hz louder due to the compression of the sound wave which would put the plot of the plane in the +half of the doppler map.  At some point it flies by you at the closest point of approach (CPA) it will fly by you which is when the track then crosses the 0Hz axis.  Then as it's flying away you hear the sound switch to a lower and lower sound frequency as the wave is elongated which puts it in the lower half of the Hz plot.
 
-<img width="1298" height="500" alt="image" src="https://github.com/user-attachments/assets/de7f2e73-4ae6-4aab-b3f7-efd871adab89" />
+<img width="1298" height="400" alt="image" src="https://github.com/user-attachments/assets/de7f2e73-4ae6-4aab-b3f7-efd871adab89" />
 
 One issue you run into with a bistatic passive radar system is that it does not tell you the location of the plane on a map, only the range and speed so when you see a detection, it could be at any any range on a circumference around your node location.
 
-<img width="1305" height="500" alt="image" src="https://github.com/user-attachments/assets/77b8bf35-4ee0-4154-9d47-0663c9382554" />
+<img width="1305" height="400" alt="image" src="https://github.com/user-attachments/assets/77b8bf35-4ee0-4154-9d47-0663c9382554" />
 
 In reality your antenna is probably directional and has a certain cone of detection so we don't have to worry about the whole radius around your location but we currently don't account for which direction your antenna is facing as well as there is still a question of where within that antenna radius the object is.
 
-<img width="1290" height="500" alt="image" src="https://github.com/user-attachments/assets/dcb6393e-5b2b-4e93-bca2-679a9631d847" />
+<img width="1290" height="400" alt="image" src="https://github.com/user-attachments/assets/dcb6393e-5b2b-4e93-bca2-679a9631d847" />
 
 There are a couple ways we overcome this issue:
 1.  ADS-B
@@ -52,11 +52,11 @@ There are a couple ways we overcome this issue:
 ## ADS-B
 Automatic Dependent Surveillance-Broadcast (ADSB) is a set of data continuously being updated to give you live information on what government approved objects are in your sky.  We use ADSB as a source of truth to compare the objects we are detecting vs the objects currently passing overhead
 
-<img width="1163" height="500" alt="image" src="https://github.com/user-attachments/assets/71951bb3-dbd3-4043-b2d2-4a3773817c52" />
+<img width="1163" height="400" alt="image" src="https://github.com/user-attachments/assets/71951bb3-dbd3-4043-b2d2-4a3773817c52" />
 
 A better tuned system will be more accurate and have closer overlap with ADSB for correlation:
 
-<img width="1077" height="854" alt="image" src="https://github.com/user-attachments/assets/daa4694f-9095-49d4-8174-8646f9bd6a6c" />
+<img width="1077" height="500" alt="image" src="https://github.com/user-attachments/assets/daa4694f-9095-49d4-8174-8646f9bd6a6c" />
 
 ## Triangulation
 
