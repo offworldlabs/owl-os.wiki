@@ -75,14 +75,16 @@ We also plan on supporting triangulation with a single surveillance antenna pick
 <img width="928" height="628" alt="image" src="https://github.com/user-attachments/assets/72c9c06e-bc83-483b-a6f3-37e8e99cbc24" />
 
 ## Tracker Preview
+The final view we currently build at your node is the tracker view.  It is still a work in progress, but the goal of this view is to highlight any objects that have flown through over the last 4 hours.
 
+<img width="1442" height="813" alt="image" src="https://github.com/user-attachments/assets/3e28bbc3-530a-498b-b190-06bd1b0d9d76" />
 
 ## Other Controller Views
-* Detections in Delay
-* Detections in Doppler
-* Detections in Delay Doppler
-* Spectrum
-* Timing
+* Detections in Delay: Detection ranges over time
+* Detections in Doppler: Detection dopplers over time
+* Detections in Delay Doppler: Range vs Velocity scatter plot
+* Spectrum: Reference channel waterfall
+* Timing: Processing time per stage
 
 ## Theoretical UAP Data
 new page to be created
