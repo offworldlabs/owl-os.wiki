@@ -102,6 +102,7 @@ Can be used to figure out what signals are best being received before you commit
  * [Telescoping Antenna](https://www.amazon.com/sspa/click?ie=UTF8&spc=MTo2MzEyNzM2OTIwNjA2ODY3OjE3ODQ2NTYzNDA6c3BfbXRmOjIwMDA4OTY1NDY4MDE1MTo6MDo6&url=%2FPOBADY-Sections-Telescopic-Connector-Replacement%2Fdp%2FB09BVNK7WV%2Fref%3Dsr_1_9_sspa%3Fcrid%3D1AU1COCHW5DZM%26dib%3DeyJ2IjoiMSJ9.cnxGRTSqp2_xyrZT9aey7IU1QKqW7CzaDBlru8zgRtnRWKLkvXIkFNXjjJABQN3IDFPA4S4w9QRfhEXBaMuJwepA6Zzp-P1_dIloKjPGMK9xwi6vQfsgWdN4Yen2TJyHpXlYRM17sJEq6izyXtcJ9NaEvXuCJKYLfWciEz-XSBEUNF5gi5qU4oB7_ywWozt0ry-UsV-0BqUfjOCAHrkAp-9a51KTyfq9dRjugS-tTF4.hqooXifHdkXMRRNyy7XDv0V3wmOr2nhNGmjeLXfXVHI%26dib_tag%3Dse%26keywords%3Dadjustable%2Bantenna%26qid%3D1784656340%26sprefix%3Dadjustable%2Bantenna%252Caps%252C162%26sr%3D8-9-spons%26sp_csd%3Dd2lkZ2V0TmFtZT1zcF9tdGY%26psc%3D1)
 
 **VHF Antennas**
+
 If a tower is close enough to you with enough power this is the preferred choice
 * [VHF Antenna 1](https://www.newark.com/stellar-labs/30-2476/deep-fringe-directional-antenna/dp/71Y5462)
 * [VHF Antenna 2](https://www.solidsignal.com/Televes-High-VHF-Antenna-106501)
