@@ -17,7 +17,7 @@ You have chosen an antenna and frequency for your node to use to detect ariel ph
 
 Phase shift example:
 
-<img width="1130" height="500" alt="image" src="https://github.com/user-attachments/assets/bcd4a87a-8155-46e9-bc50-f09a9f9c0ab6" />
+<img width="1107" height="500" alt="image" src="https://github.com/user-attachments/assets/2d49e4dd-9087-4387-ad95-414a2a6f0d6d" />
 
 The output of those differences in phase shift are shown in the Passive Radar live data plot
 
