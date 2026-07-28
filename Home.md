@@ -1,4 +1,4 @@
-## Welcome!
+## Welcome
 
 Welcome to the RETINA wiki!  If you’re reading this and you've already bought the kit, Congratulations, thank you for contributing to science!
 
