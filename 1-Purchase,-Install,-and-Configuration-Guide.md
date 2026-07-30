@@ -6,7 +6,7 @@ Please use this page as your initial starting point to learn about the system, h
 ## RETINA System Overview
 <img width="737" height="493" alt="image" src="https://github.com/user-attachments/assets/08a11c61-5964-4e93-abe2-75ce15f1d7fe" />
 
-The core components of the system are the Raspberry Pi, the RSPduo, the reference and surveillance antennas, and the nearby station you select as your pilot signal. The local station emits radio waves across the surrounding area, and your antennas pick them up. The SDR digitizes both the reference waves and the reflected waves bouncing off nearby objects, and the Pi processes them into data we use to log locally and send to the cloud for post-processing and aerial signature management. For more on bistatic radar and how it works, please visit [[Offworld Labs](https://offworldlabs.com/)](https://offworldlabs.com/).
+The core components of the system are the Raspberry Pi, the RSPduo, the reference and surveillance antennas, and the nearby station you select as your pilot signal. The local station emits radio waves across the surrounding area, and your antennas pick them up. The SDR digitizes both the reference waves and the reflected waves bouncing off nearby objects, and the Pi processes them into data we use to log locally and send to the cloud for post-processing and aerial signature management. For more on bistatic radar and how it works, please visit [Offworld Labs](https://offworldlabs.com/).
 
 ## Ordering Antennas
 ### Option A. If You Have Not Ordered or Have Not Received Our Hardware Yet
@@ -22,14 +22,14 @@ Before you purchase your antennas, you first need to decide which tower you will
 1. If the tower is too close — within a couple of miles — the SDR can be overwhelmed by its signal, and that frequency will not be usable. Note: these are approximations. Your SDR will tell you the true power of the signal once the system is connected. Many factors affect signal, including weather, your mounting location, the direction and type of each antenna, and other miscellaneous factors.
 1. Prioritize a VHF tower over UHF if you can, as it is easier to work with and better for capturing longer-range data.
 1. If neither VHF nor UHF has decent options, you can use FM as well, but make sure you choose a station with a steady stream of music — talk stations have pauses in signal when no one is speaking, and a steady stream of sound is preferred. To do this, select "Add Frequency" and add 88, 89, 90, etc., all the way to 108 to capture the full range of FM bands that may be in your area.
-1. Locate 2-3 towers that could be usable and note their callsigns, frequencies, longitudes, latitudes, and heights above sea level. Note: it is also recommended that you confirm those callsigns still exist on [[the FCC website](https://www.fccinfo.com/cmdpro.php?sz=L&wd=1920)](https://www.fccinfo.com/cmdpro.php?sz=L&wd=1920) and that the signal is a steady, usable TV channel. High power (>15 kW) is preferred.
+1. Locate 2-3 towers that could be usable and note their callsigns, frequencies, longitudes, latitudes, and heights above sea level. Note: it is also recommended that you confirm those callsigns still exist on [the FCC website](https://www.fccinfo.com/cmdpro.php?sz=L&wd=1920)] and that the signal is a steady, usable TV channel. High power (>15 kW) is preferred.
 
 ### Option B. If You Have Already Received Your Hardware
 Ideally try Option A first, as it's simpler for first-time users, but you can use this section as verification, or in lieu of Option A if you prefer to get more technical.
 
 1. Install your Pi and RSPduo per the Install section.
 1. Configure your Pi and RSPduo per the Configuration section. Follow the normal configuration process but skip the Tower Selection section, since you don't have your final antennas yet.
-1. Enter SDRconnect Mode, described [[here](https://github.com/offworldlabs/owl-os/wiki/3-Signal-Investigation)](https://github.com/offworldlabs/owl-os/wiki/3-Signal-Investigation).
+1. Enter SDRconnect Mode, described [here](https://github.com/offworldlabs/owl-os/wiki/3-Signal-Investigation)].
 1. Look for strong pilot signals at upper VHF (169 to 216 MHz), UHF (512-608 MHz), and FM (88 to 108 MHz). A TV channel appears as a ~6 MHz-wide "hill" that rises 20-30 dB above the neighboring noise; an FM station is much narrower (~200 kHz wide) but should still rise well above the noise floor.
 1. Cross-reference these results against Option A's Tower Finder results.
 
@@ -46,7 +46,7 @@ Ideally try Option A first, as it's simpler for first-time users, but you can us
 1. Choose a location indoors near a 120V outlet to store these devices, within range of Wi-Fi. If you have an outdoor waterproof storage case for the items, you will still need to make sure you can route a 120V plug to the case safely. Choose a location as close to the surveillance antenna as possible to reduce signal loss over the cable run.
 1. You are welcome to power on the system at any time, whether or not all cables have been connected; the system is plug-and-play in any order.
 
-If you need to reflash your microSD card to reinstall your operating system for any reason, follow [[these instructions](https://github.com/offworldlabs/owl-os/wiki/OWL-OS-microSD-Card-Imaging)](https://github.com/offworldlabs/owl-os/wiki/OWL-OS-microSD-Card-Imaging) to flash a 64 GB or larger card.
+If you need to reflash your microSD card to reinstall your operating system for any reason, follow [these instructions](https://github.com/offworldlabs/owl-os/wiki/OWL-OS-microSD-Card-Imaging) to flash a 64 GB or larger card.
 
 ### Antennas
 1. Mount your surveillance antenna as high as possible for best signal reception. At least 10 ft off the ground is recommended, but the higher the better. If mounting on the roof, use something like a chimney for stability.
@@ -86,7 +86,7 @@ Once the Raspberry Pi is powered on and all of the components are plugged in suc
 Congratulations — if you've made it this far, you are all done and your system is now capturing data! Your data will be captured and uploaded to the Offworld Labs servers and made publicly available each day for anyone to post-process. Here are some other helpful tips to monitor your system:
 
 ### Monitoring Real-Time Data
-To monitor the system and the data it is picking up, go to your node dashboard at owl.local. The data being collected is explained more in depth [[here](https://github.com/offworldlabs/owl-os/wiki/3-Understanding-Node-Data)](https://github.com/offworldlabs/owl-os/wiki/3-Understanding-Node-Data).
+To monitor the system and the data it is picking up, go to your node dashboard at owl.local. The data being collected is explained more in depth [here](https://github.com/offworldlabs/owl-os/wiki/3-Understanding-Node-Data).
 
 ### Validating Your Data
 To validate whether you are capturing aerial phenomena above you, like planes, open two screens side by side:
@@ -100,7 +100,7 @@ You can also let the system run for 4 hours, take a screenshot of the tracker vi
 ### Experimenting with Other Towers & Frequencies
 You can always experiment with different frequencies, and this is actually encouraged. A VHF tower 30 miles away may perform worse than an FM station 10 miles away — it all depends on your situation and setup. To compare performance, you have two options:
 
-1. Compare the frequencies and pilot signals you are receiving using SDRconnect mode, manually checking different frequencies and gains. Follow the SDRconnect Mode walkthrough [[here](https://github.com/offworldlabs/owl-os/wiki/3-Signal-Investigation)](https://github.com/offworldlabs/owl-os/wiki/3-Signal-Investigation).
+1. Compare the frequencies and pilot signals you are receiving using SDRconnect mode, manually checking different frequencies and gains. Follow the SDRconnect Mode walkthrough [here](https://github.com/offworldlabs/owl-os/wiki/3-Signal-Investigation).
 1. Use the Validating Your Data method described above to compare performance and see how far out you can capture real data.
 
 ### Server Data
@@ -113,6 +113,6 @@ We will define a wiki on the data, its format, and how to interpret it in a new 
 ## Issues
 If you run into issues with your system or downloading data:
 
-* Troubleshooting steps can be found [[here](https://github.com/offworldlabs/owl-os/wiki/3-Signal-Investigation)](https://github.com/offworldlabs/owl-os/wiki/3-Signal-Investigation)
-* A list of known issues can be found [[here](https://github.com/offworldlabs/owl-os/wiki/5-Known-Issues)](https://github.com/offworldlabs/owl-os/wiki/5-Known-Issues)
-* Or, if you still have questions or issues, please reach out to [[info@offworldlabs.com](mailto:info@offworldlabs.com)](mailto:info@offworldlabs.com)
+* Troubleshooting steps can be found [here](https://github.com/offworldlabs/owl-os/wiki/3-Signal-Investigation)
+* A list of known issues can be found [here](https://github.com/offworldlabs/owl-os/wiki/5-Known-Issues)
+* Or, if you still have questions or issues, please reach out to [info@offworldlabs.com](mailto:info@offworldlabs.com)
