@@ -6,14 +6,14 @@ The goal of this page is to explain the type of data being collected on your nod
 * ADS-B
 * Tracker Preview
 
-You can access all of these views from [[your node](http://owl.local/)](http://owl.local/).
+You can access all of these views from [your node](http://owl.local/).
 
 ## The Basics
-What is bistatic radar? Hopefully you've read some of the basics on [[our website](https://retina.fm/)](https://retina.fm/). This diagram from our site shows a basic picture of what's happening:
+What is bistatic radar? Hopefully you've read some of the basics on [our website](https://retina.fm/). This diagram from our site shows a basic picture of what's happening:
 
 <img width="455" height="413" alt="image" src="https://github.com/user-attachments/assets/a41f6e98-022c-4bab-ad82-f717ff5b3ed6" />
 
-Hopefully you've chosen an antenna and frequency such that your system can now detect signatures in the sky. To detect an object, your reference antenna picks up the baseline pilot signal directly from the transmitter, and the system compares it against the surveillance antenna, which picks up reflections of that same signal off nearby objects. A moving object shifts the frequency of its reflection slightly due to the [[Doppler Effect](https://www.youtube.com/watch?v=Ur3F-JLdq_Q)](https://www.youtube.com/watch?v=Ur3F-JLdq_Q). By cross-correlating the two channels, we can measure two things: the object's range (from the time delay between the direct signal and the reflection) and its relative velocity (from the Doppler frequency shift).
+Hopefully you've chosen an antenna and frequency such that your system can now detect signatures in the sky. To detect an object, your reference antenna picks up the baseline pilot signal directly from the transmitter, and the system compares it against the surveillance antenna, which picks up reflections of that same signal off nearby objects. A moving object shifts the frequency of its reflection slightly due to the [Doppler Effect](https://www.youtube.com/watch?v=Ur3F-JLdq_Q). By cross-correlating the two channels, we can measure two things: the object's range (from the time delay between the direct signal and the reflection) and its relative velocity (from the Doppler frequency shift).
 
 Doppler shift example:
 
@@ -32,7 +32,7 @@ To take the visualization a step further, we don't just want a single instant in
 
 <img width="1369" height="500" alt="image" src="https://github.com/user-attachments/assets/ac2b1825-67cc-410c-91b5-a722900e4f58" />
 
-Imagine [[a car driving past you](https://www.youtube.com/watch?v=P8wx2ckyENk)](https://www.youtube.com/watch?v=P8wx2ckyENk). As it approaches, you hear its horn at a higher pitch because the sound waves are compressed — this puts the car in the 0 to +300 Hz upper half of the Doppler map. At its closest point of approach (CPA), the track crosses the 0 Hz line. As it drives away, the pitch drops because the waves are stretched, which puts it in the 0 to -300 Hz lower half of the map.
+Imagine [a car driving past you](https://www.youtube.com/watch?v=P8wx2ckyENk). As it approaches, you hear its horn at a higher pitch because the sound waves are compressed — this puts the car in the 0 to +300 Hz upper half of the Doppler map. At its closest point of approach (CPA), the track crosses the 0 Hz line. As it drives away, the pitch drops because the waves are stretched, which puts it in the 0 to -300 Hz lower half of the map.
 
 <img width="1283" height="400" alt="image" src="https://github.com/user-attachments/assets/b69af58c-1ab0-4f7b-86d5-d60bfdaea87b" />
 
