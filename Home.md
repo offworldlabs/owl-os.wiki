@@ -20,6 +20,8 @@ Note it will be more expensive purchasing them individually than through Offworl
 
 * [Known Issues](https://github.com/offworldlabs/owl-os/wiki/5-Known-Issues)
 
-* Server Data
+* [Server Data](https://github.com/offworldlabs/owl-os/wiki/6-Server-Data)
+
+* [Theoretical UAP Detections](https://github.com/offworldlabs/owl-os/wiki/7-Theoretical-UAP-Data)
 
 * [Flashing the OS on your own memory card](https://github.com/offworldlabs/owl-os/wiki/9-OWL-OS-microSD-Card-Imaging)
