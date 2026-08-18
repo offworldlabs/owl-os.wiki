@@ -9,34 +9,35 @@ Please use this page as your initial starting point to learn about the system, h
 The core components of the system are the Raspberry Pi, the RSPduo, the reference and surveillance antennas, and the nearby station you select as your pilot signal. The local station emits radio waves across the surrounding area, and your antennas pick them up. The SDR digitizes both the reference waves and the reflected waves bouncing off nearby objects, and the Pi processes them into data we use to log locally and send to the cloud for post-processing and aerial signature management. For more on bistatic radar and how it works, please visit [Offworld Labs](https://offworldlabs.com/).
 
 ## Ordering Antennas
-### Option A. If You Have Not Ordered or Have Not Received Our Hardware Yet
-#### Find Your Local Towers
+### Find Your Potential Local Towers
 Before you purchase your antennas, you first need to decide which tower you will use. This determines the antenna shape you need to purchase.
 
+#### Option A. If You Have Not Ordered or Have Not Received Our Hardware Yet
+
 1. Go to https://towers.retina.fm/ , or if you already have your system installed, use the "Find Towers" button in the configuration flow.
-1. Figure out your latitude, longitude, and altitude above sea level by allowing Tower Finder to use your location or by searching online.
+1. Figure out your latitude, longitude, and altitude above sea level by allowing Tower Finder to use your location or by searching online.  The easiest way to get accurate lat and long data is to find the location of your home or node on google maps and right click, this will show very accurate coordinates that can be used.
+
+<img width="592" height="404" alt="image" src="https://github.com/user-attachments/assets/6c806cc8-5d7a-4b68-b6a4-4e537679997a" />
+
 1. Change the data source to the correct country, or you will not get correct results.
 
-#### Choose Your Frequency
-1. Find a tower ideally somewhere between 3 and 20 miles of your house.
-1. If the tower is too close — within a couple of miles — the SDR can be overwhelmed by its signal, and that frequency will not be usable. Note: these are approximations. Your SDR will tell you the true power of the signal once the system is connected. Many factors affect signal, including weather, your mounting location, the direction and type of each antenna, and other miscellaneous factors.
-1. Prioritize a VHF tower over UHF if you can, as it is easier to work with and better for capturing longer-range data.
-1. If neither VHF nor UHF has decent options, you can use FM as well, but make sure you choose a station with a steady stream of music — talk stations have pauses in signal when no one is speaking, and a steady stream of sound is preferred. To do this, select "Add Frequency" and add 88, 89, 90, etc., all the way to 108 to capture the full range of FM bands that may be in your area.
-1. Locate 2-3 towers that could be usable and note their callsigns, frequencies, longitudes, latitudes, and heights above sea level. Note: it is also recommended that you confirm those callsigns still exist on [the FCC website](https://www.fccinfo.com/cmdpro.php?sz=L&wd=1920)] and that the signal is a steady, usable TV channel. High power (>15 kW) is preferred.
-
-### Option B. If You Have Already Received Your Hardware
-Ideally try Option A first, as it's simpler for first-time users, but you can use this section as verification, or in lieu of Option A if you prefer to get more technical.
-
+#### Option B. If You Have Already Received Your Hardware
 1. Install your Pi and RSPduo per the Install section.
-1. Configure your Pi and RSPduo per the Configuration section. Follow the normal configuration process but skip the Tower Selection section, since you don't have your final antennas yet.
-1. Enter SDRconnect Mode, described [here](https://github.com/offworldlabs/owl-os/wiki/3-Signal-Investigation)].
-1. Look for strong pilot signals at upper VHF (169 to 216 MHz), UHF (512-608 MHz), and FM (88 to 108 MHz). A TV channel appears as a ~6 MHz-wide "hill" that rises 20-30 dB above the neighboring noise; an FM station is much narrower (~200 kHz wide) but should still rise well above the noise floor.
-1. Cross-reference these results against Option A's Tower Finder results.
+1. Configure your Pi and RSPduo per the Configuration section. Follow the normal configuration process and use the "Find Towers" configuration section to identify the list of viable towers in your area.
+
+#### Identifying The Frequencies of Your Towers
+Once you have the list of towers from tower finder or from configuration:
+1. Find 2-3 towers within 20 miles of your house
+1. Prioritize a VHF tower (174-216MHz) over UHF (470-608MHz) if you can as it can capture further ranges generally but UHF is still a good option
+1. If neither VHF nor UHF has decent options, you can use FM as well, but make sure you choose a station with a steady stream of music — talk stations have pauses in signal when no one is speaking, and a steady stream of sound is preferred. To do this, select "Add Frequency" and add 88, 89, 90, etc., all the way to 108 to capture the full range of FM bands that may be in your area.
+1. It is also recommended that you confirm those call signs still exist on [the FCC website](https://www.fccinfo.com/cmdpro.php?sz=L&wd=1920)] and that the signal is a steady, usable TV channel. High power (>15 kW) is preferred.
+1. Note the each towers call signs, frequencies, longitudes, latitudes, and heights above sea level.
 
 ### Purchase Your Antennas
-1. Once you have chosen your station, or have 2-3 options, you are ready to purchase your antennas.
+1. Once you have chosen your station, or have 2-3 frequency options, you are ready to purchase your antennas.
 1. Choose a surveillance antenna that covers the frequencies of the towers you have chosen. A directional antenna is recommended, ideally with up to ~10 dB of gain.
-1. Choose a reference antenna that also covers the frequencies of the towers you have chosen. Single-pole or dipole antennas are recommended. You may need to buy an adjustable reference antenna if you can't find one with the correct frequencies, or you could use another directional antenna as a reference.
+1. Choose a reference antenna that also covers the frequencies of the towers you have chosen. Single-pole or dipole antennas can be used if the signal is strong enough but getting a second antenna similar to what you will use for surveillance is helpful as you want the best reference signal as well for best results.
+Example antennas are shown [here](https://github.com/offworldlabs/owl-os/wiki/4-Troubleshooting-and-Tuning#chosen-reference-and-surveillance-antennas)
 
 ## Install
 ### Raspberry Pi & RSPduo
