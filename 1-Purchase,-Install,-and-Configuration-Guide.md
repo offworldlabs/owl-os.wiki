@@ -6,7 +6,11 @@ Please use this page as your initial starting point to learn about the system, h
 ## RETINA System Overview
 <img width="897" height="552" alt="image" src="https://github.com/user-attachments/assets/d08fead2-e229-4ab4-9b7f-a803c34c31be" />
 
-The core components of the system are the Raspberry Pi, the RSPduo, the reference and surveillance antennas, and the nearby station you select as your pilot signal. The local station emits radio waves across the surrounding area, and your antennas pick them up. The SDR digitizes both the reference waves and the reflected waves bouncing off nearby objects, and the Pi processes them into data we use to log locally and send to the cloud for post-processing and aerial signature management. For more on bistatic radar and how it works, please visit [Offworld Labs](https://offworldlabs.com/).
+The core components of the system are the Raspberry Pi, the RSPduo, the reference and surveillance antennas, and the nearby station you select as your pilot signal. 
+
+The local station emits radio waves across the surrounding area, and your antennas pick them up. The SDR digitizes both the reference waves and the reflected waves bouncing off nearby objects, and the Pi processes them into data we use to log locally and send to the cloud for post-processing and aerial signature management. 
+
+For more on bistatic radar and how it works, please visit [Offworld Labs](https://offworldlabs.com/).
 
 ## Ordering Antennas
 ### Find Your Potential Local Towers
