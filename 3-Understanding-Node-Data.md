@@ -6,7 +6,7 @@ The goal of this page is to explain the type of data being collected on your nod
 * ADS-B
 * Tracker Preview
 
-You can access all of these views from [your node](http://owl.local/).
+You can access all of these views from your node at the URL: http://owl.local/.
 
 ## The Basics
 What is bistatic radar? Hopefully you've read some of the basics on [our website](https://retina.fm/). This diagram from our site shows a basic picture of what's happening:
