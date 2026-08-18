@@ -40,7 +40,7 @@ One limitation of a bistatic passive radar system is that it doesn't tell you th
 
 <img width="1305" height="400" alt="image" src="https://github.com/user-attachments/assets/77b8bf35-4ee0-4154-9d47-0663c9382554" />
 
-In reality your antenna is probably directional, with a certain cone of detection, so you don't have to worry about the full circle around your location. Two caveats: we currently don't account for which direction your antenna is facing, and even if we did, there's still the question of where within that narrower arc the object actually is.
+In reality your antenna is probably directional, with a certain cone of detection.  With some math we run in the node we are still able to derive which direction your antenna is probably facing, so you don't have to worry about the full circle around your location.  There's still the question of where within that narrower arc the object actually is.
 
 <img width="1290" height="400" alt="image" src="https://github.com/user-attachments/assets/dcb6393e-5b2b-4e93-bca2-679a9631d847" />
 
