@@ -126,7 +126,9 @@ To validate whether you are capturing aerial phenomena above you, like planes, o
 * Navigate another tab to your owl.local home page and open the ADS-B map of your area.
 * Confirm that when a plane flies by at a certain distance, you then see an expected track on the max-hold map at the same distance and time.
 
-You can also let the system run for 4 hours, take a screenshot of the tracker view, and compare it to a different setup's tracker view.
+You can also let the system run for 4 hours, check back in, and hopefully it will display tracks of detected objects similar to this:
+
+<img width="1276" height="440" alt="image" src="https://github.com/user-attachments/assets/6ca28c36-a0fe-4934-a66e-f58b22098c6a" />
 
 ### Experimenting with Other Towers & Frequencies
 You can always experiment with different frequencies, and this is actually encouraged. A VHF tower 30 miles away may perform worse than an UHF station 10 miles away, it all depends on your situation and setup. To compare performance, you have two options:
