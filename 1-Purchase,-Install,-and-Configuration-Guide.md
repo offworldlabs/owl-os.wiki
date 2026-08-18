@@ -14,7 +14,7 @@ For more on bistatic radar and how it works, please visit [Offworld Labs](https:
 
 ## Ordering Antennas
 ### Find Your Potential Local Towers
-Before you purchase your antennas, you first need to decide which tower you will use. This determines the antenna shape you need to purchase.
+Before you purchase your antennas, you first need to decide which tower you will use. This determines the antenna you need to purchase.
 
 Figure out your latitude, longitude, and altitude above sea level by allowing Tower Finder to use your location or by searching online.  The easiest way to get accurate lat and long data is to find the location of your home or node on google maps and right click, this will show very accurate coordinates that can be used.
 
