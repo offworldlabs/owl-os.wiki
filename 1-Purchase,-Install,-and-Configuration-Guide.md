@@ -39,7 +39,7 @@ Note: If neither VHF nor UHF has decent options, you can use FM as well, but mak
 
 ### Purchase Your Antennas
 1. Once you have chosen your station, or have 2-3 frequency options, you are ready to purchase your antennas.
-1. Choose a surveillance antenna that covers the frequencies of the towers you have chosen. A directional antenna is recommended, ideally with up to ~10 dB of gain.
+1. Choose a surveillance antenna that covers the frequencies of the towers you have chosen. A directional antenna is recommended, ideally with >10 dB of gain.
 1. Choose a reference antenna that also covers the frequencies of the towers you have chosen. Single-pole or dipole antennas can be used if the signal is strong enough but getting a second antenna similar to what you will use for surveillance is helpful as you want the best reference signal as well for best results.
 Example antennas are shown [here](https://github.com/offworldlabs/owl-os/wiki/4-Troubleshooting-and-Tuning#chosen-reference-and-surveillance-antennas)
 
@@ -48,20 +48,22 @@ Example antennas are shown [here](https://github.com/offworldlabs/owl-os/wiki/4-
 1. Make sure the Raspberry Pi is inside the protective case and the cooling fan and heatsink are installed properly.
 1. Connect the Raspberry Pi and RSPduo with the USB A-to-B cable. It does not matter which USB slot it is plugged into.
 1. Confirm the microSD card is firmly seated in the Raspberry Pi.
-1. Choose a location indoors near a 120V outlet to store these devices, within range of Wi-Fi. If you have an outdoor waterproof storage case for the items, you will still need to make sure you can route a 120V plug to the case safely. Choose a location as close to the surveillance antenna as possible to reduce signal loss over the cable run.
+1. Choose a location indoors near a 120V outlet to store these devices, within range of Wi-Fi. Choose a location as close to the surveillance and reference antennas as possible to reduce signal loss over the cable run.
 1. You are welcome to power on the system at any time, whether or not all cables have been connected; the system is plug-and-play in any order.
+Note: If you have an outdoor waterproof storage case for the items, you will still need to make sure you can route a 120V plug to the case safely. 
 
 If you need to reflash your microSD card to reinstall your operating system for any reason, follow [these instructions](https://github.com/offworldlabs/owl-os/wiki/OWL-OS-microSD-Card-Imaging) to flash a 64 GB or larger card.
 
 ### Antenna Mounting
 1. Mount your surveillance antenna as high as possible for best signal reception. If mounting on the roof, use something like a chimney for stability.
-1. Your reference antenna is okay to mount indoors if it is smaller, but mounting it as high as possible is also recommended for best results.
+1. Your reference antenna is okay to mount indoors if it is smaller, but mounting it as high as possible, like on your roof, is also recommended for best results.
 1. Connect your coax cables and route them as directly as possible to the location of your RSPduo.  You want to mount your antenna as close as possible to the RSPduo to keep the losses to a minimum with the signal.  
 1. Connect your reference coax cable to RSPduo antenna port 1 and your surveillance antenna to antenna port 2, using the SMA-to-coax adapters. Your reference antenna may already have an SMA connector on it.
-1. It is recommended you also get 2-4 ferrites for your system: install a ferrite at each end of the surveillance and reference antennas coax plugging in to the SDR, and optionally a ferrite at the antenna ends of the reference and surveillance coax. To install a ferrite, run the coax through the ferrite core, then loop it back around once or twice through the core again for a total of 2-3 passes before connecting the coax. Examples are shown [here](https://github.com/offworldlabs/owl-os/wiki/4-Troubleshooting-and-Tuning#cable-length-and-losses)
+1. It is recommended you also get 2-4 ferrites for your system: install a ferrite at each end of the surveillance and reference antennas coax plugging in to the SDR, and optionally a ferrite at the antenna ends of the reference and surveillance coax. Examples are shown [here](https://github.com/offworldlabs/owl-os/wiki/4-Troubleshooting-and-Tuning#cable-length-and-losses)
 
 ### Antenna Direction
 **Reference Antenna Direction:** Face it directly toward the location of the transmitting antenna you have chosen.  We call an imaginary line from your system to the transmitting antenna the Baseline.
+
 **Surveillance Antenna Direction:** Imagine drawing a perpendicular line through the baseline.  You will likely have best results pointing your surveillance antenna somewhere along that perpendicular line to the baseline.  If you can locate the azimuth of the transmitting antenna that will likely tell you which side of the baseline to point your antenna toward as well.  
 
 An example is shown here:
