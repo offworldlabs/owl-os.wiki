@@ -176,9 +176,10 @@ Rotate the surveillance antenna through vertical, horizontal, and several slant 
 To reduce noise in your cable set up there are a couple of recommendations:
 * You can use whatever cable you choose to run to antennas, but it is recommended you use low loss cabling.  In the case of Coax RG6 is usable but will have loss compared to RG11.
 * It is also very important to reduce the length of your antenna cables as much as possible to reduce signal attenuation. Keep the distance from the SDR to your antenna as tight as possible.
-* Use ferrites or a balun on both ends of the cable to reduce [common mode noise](https://en.wikipedia.org/wiki/Common-mode_signal)
- 
-Ferrites on the SDR side of surv and ref coax cables
+* Use ferrites or a balun on at least the RSPduo side of the cable to reduce [common mode noise](https://en.wikipedia.org/wiki/Common-mode_signal). To install a ferrite, run the coax through the ferrite core, then loop it back around once or twice through the core again for a total of 2-3 passes before connecting the coax.
+* It is also recommended to install ferrites or a balun on the antenna connection side of the coax for further noise removal.
+
+Ferrites on the SDR side of surv and ref coax cables:
 
 <img width="452" height="539" alt="image" src="https://github.com/user-attachments/assets/dd143a35-7b2e-4d69-b5ca-d052cb28534e" />
 
