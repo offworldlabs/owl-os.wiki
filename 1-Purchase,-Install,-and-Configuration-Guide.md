@@ -107,6 +107,13 @@ Once the Raspberry Pi is powered on and all of the components are plugged in suc
 1. Use the Find Towers button and confirm the towers you found before are still the best candidates. If there is a better tower unaccounted for in your original search, you are welcome to try that tower and frequency and see if it works for detection.
 1. Choose the tower and its accompanying frequency you would like to use, and select Save & Continue.
 
+### Gain Calibration
+1. Once configuration is complete go to the configuration section and find the "Capture" section
+1. Click Auto-Calibrate to have the system set up a configuration of gains that allow for best signal capture
+1. Feel free to test different configurations of gains, the goal should be to have a steady -10dBFS for both reference and surveillance.  You can use Low Noise Amplifier State, Surveillance Gain Reduction, and Reference Gain Reduction to do this
+
+<img width="849" height="802" alt="image" src="https://github.com/user-attachments/assets/c3009c2e-5fa6-4203-ad2b-f6182eaf5dad" />
+
 ## Operation
 Congratulations, if you've made it this far, you are all done and your system is now capturing data! Your data will be captured and uploaded to the Offworld Labs servers and made publicly available each day for anyone to post-process. Here are some other helpful tips to monitor your system:
 
@@ -122,9 +129,9 @@ To validate whether you are capturing aerial phenomena above you, like planes, o
 You can also let the system run for 4 hours, take a screenshot of the tracker view, and compare it to a different setup's tracker view.
 
 ### Experimenting with Other Towers & Frequencies
-You can always experiment with different frequencies, and this is actually encouraged. A VHF tower 30 miles away may perform worse than an FM station 10 miles away — it all depends on your situation and setup. To compare performance, you have two options:
+You can always experiment with different frequencies, and this is actually encouraged. A VHF tower 30 miles away may perform worse than an UHF station 10 miles away, it all depends on your situation and setup. To compare performance, you have two options:
 
-1. Compare the frequencies and pilot signals you are receiving using SDRconnect mode, manually checking different frequencies and gains. Follow the SDRconnect Mode walkthrough [here](https://github.com/offworldlabs/owl-os/wiki/3-Signal-Investigation).
+1. Compare the frequencies and pilot signals you are receiving using SDRconnect mode, manually checking different frequencies and gains. Follow the SDRconnect Mode walkthrough [here](https://github.com/offworldlabs/owl-os/wiki/4-Troubleshooting-and-Tuning).
 1. Use the Validating Your Data method described above to compare performance and see how far out you can capture real data.
 
 ### Server Data
