@@ -62,6 +62,8 @@ If you need to reflash your microSD card to reinstall your operating system for 
 1. It is recommended you also get 2-4 ferrites for your system: install a ferrite at each end of the surveillance and reference antennas coax plugging in to the SDR, and optionally a ferrite at the antenna ends of the reference and surveillance coax. Examples are shown [here](https://github.com/offworldlabs/owl-os/wiki/4-Troubleshooting-and-Tuning#cable-length-and-losses)
 
 ### Antenna Direction
+Generally point your antenna above the tree line for best results.  More on this [here](https://github.com/offworldlabs/owl-os/wiki/4-Troubleshooting-and-Tuning#cable-length-and-losses)
+
 **Reference Antenna Direction:** Face it directly toward the location of the transmitting antenna you have chosen.  We call an imaginary line from your system to the transmitting antenna the Baseline.
 
 **Surveillance Antenna Direction:** Imagine drawing a perpendicular line through the baseline.  You will likely have best results pointing your surveillance antenna somewhere along that perpendicular line to the baseline.  If you can locate the azimuth of the transmitting antenna that will likely tell you which side of the baseline to point your antenna toward as well.  
@@ -73,8 +75,6 @@ An example is shown here:
 Your antennas would probably need to look something like this:
  
 <img width="773" height="650" alt="image" src="https://github.com/user-attachments/assets/3f9786aa-e551-4a9f-8163-d2252312554d" />
-
-Generally point your antenna above the tree line for best results.  More on this [here](https://github.com/offworldlabs/owl-os/wiki/4-Troubleshooting-and-Tuning#cable-length-and-losses)
 
 ## Grounding
 <img width="619" height="898" alt="image" src="https://github.com/user-attachments/assets/575024fa-5bd5-4094-b7a7-ddd3f0de6a06" />
