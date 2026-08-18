@@ -146,7 +146,7 @@ In the case of living on the edge of the antenna's signal, there is likely a sin
 
 Your antennas would probably need to look something like this:
  
-<img width="773" height="550" alt="image" src="https://github.com/user-attachments/assets/3f9786aa-e551-4a9f-8163-d2252312554d" />
+<img width="773" height="600" alt="image" src="https://github.com/user-attachments/assets/3f9786aa-e551-4a9f-8163-d2252312554d" />
 
 **Example 2**
  
