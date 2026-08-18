@@ -32,9 +32,10 @@ Figure out your latitude, longitude, and altitude above sea level by allowing To
 Once you have the list of towers from tower finder or from configuration:
 1. Find 2-3 towers within 20 miles of your house
 1. Prioritize a VHF tower (174-216MHz) over UHF (470-608MHz) if you can as it can capture further ranges generally but UHF is still a good option
-1. If neither VHF nor UHF has decent options, you can use FM as well, but make sure you choose a station with a steady stream of music — talk stations have pauses in signal when no one is speaking, and a steady stream of sound is preferred. To do this, select "Add Frequency" and add 88, 89, 90, etc., all the way to 108 to capture the full range of FM bands that may be in your area.
 1. It is also recommended that you confirm those call signs still exist on [the FCC website](https://www.fccinfo.com/cmdpro.php?sz=L&wd=1920)] and that the signal is a steady, usable TV channel. High power (>15 kW) is preferred.
 1. Note the each towers call signs, frequencies, longitudes, latitudes, and heights above sea level.
+
+Note: If neither VHF nor UHF has decent options, you can use FM as well, but make sure you choose a station with a steady stream of music — talk stations have pauses in signal when no one is speaking, and a steady stream of sound is preferred. To do this, select "Add Frequency" and add 88, 89, 90, etc., all the way to 108 to capture the full range of FM bands that may be in your area.
 
 ### Purchase Your Antennas
 1. Once you have chosen your station, or have 2-3 frequency options, you are ready to purchase your antennas.
