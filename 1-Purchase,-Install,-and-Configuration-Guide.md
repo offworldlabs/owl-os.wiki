@@ -65,7 +65,7 @@ An example is shown here:
 
 Your antennas would probably need to look something like this:
  
-<img width="773" height="600" alt="image" src="https://github.com/user-attachments/assets/3f9786aa-e551-4a9f-8163-d2252312554d" />
+<img width="773" height="650" alt="image" src="https://github.com/user-attachments/assets/3f9786aa-e551-4a9f-8163-d2252312554d" />
 
 Generally point your antenna above the tree line for best results.  More on this [here](https://github.com/offworldlabs/owl-os/wiki/4-Troubleshooting-and-Tuning#cable-length-and-losses)
 
