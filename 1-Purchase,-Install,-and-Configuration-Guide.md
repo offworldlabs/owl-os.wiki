@@ -111,7 +111,7 @@ Once the Raspberry Pi is powered on and all of the components are plugged in suc
 Congratulations, if you've made it this far, you are all done and your system is now capturing data! Your data will be captured and uploaded to the Offworld Labs servers and made publicly available each day for anyone to post-process. Here are some other helpful tips to monitor your system:
 
 ### Monitoring Real-Time Data
-To monitor the system and the data it is picking up, go to your node dashboard at owl.local. The data being collected is explained more in depth [here](https://github.com/offworldlabs/owl-os/wiki/3-Understanding-Node-Data).
+To monitor the system and the data it is picking up, go to your node dashboard at owl.local. The data being collected is explained more in depth in the [Understanding Node Data Page](https://github.com/offworldlabs/owl-os/wiki/3-Understanding-Node-Data).
 
 ### Validating Your Data
 To validate whether you are capturing aerial phenomena above you, like planes, open two screens side by side:
