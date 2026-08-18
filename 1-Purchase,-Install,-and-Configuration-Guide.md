@@ -120,7 +120,7 @@ Congratulations, if you've made it this far, you are all done and your system is
 ### Monitoring Real-Time Data
 To monitor the system and the data it is picking up, go to your node dashboard at owl.local. The data being collected is explained more in depth in the [Understanding Node Data Page](https://github.com/offworldlabs/owl-os/wiki/3-Understanding-Node-Data).
 
-### Validating Your Data
+### Validating Data Collection
 To validate whether you are capturing aerial phenomena above you, like planes, open two screens side by side:
 * Open the max-hold map from the controller screens.
 * Navigate another tab to your owl.local home page and open the ADS-B map of your area.
@@ -130,6 +130,9 @@ You can also let the system run for 4 hours, check back in, and hopefully it wil
 
 <img width="1200" height="300" alt="image" src="https://github.com/user-attachments/assets/6ca28c36-a0fe-4934-a66e-f58b22098c6a" />
 
+### How to Interpret the Data
+Great, I'm collecting data, but what is this data?  [The Understanding Node Data Section](https://github.com/offworldlabs/owl-os/wiki/3-Understanding-Node-Data) is a deeper dive into the data being collected, how to interpret it, and what a theoretical UAP may look like.
+
 ### Experimenting with Other Towers & Frequencies
 You can always experiment with different frequencies, and this is actually encouraged. A VHF tower 30 miles away may perform worse than an UHF station 10 miles away, it all depends on your situation and setup. To compare performance, you have two options:
 
@@ -137,11 +140,11 @@ You can always experiment with different frequencies, and this is actually encou
 1. Use the Validating Your Data method described above to compare performance and see how far out you can capture real data.
 
 ### Server Data
-All data is made publicly available here: https://dash.retina.fm/
+All data is made publicly available on [our RETINA server](https://dash.retina.fm/)
 
 Navigate to the Data Explorer tab on the left and you will see all the data available for that day from every node.
 
-We will define a wiki on the data, its format, and how to interpret it in a new page to be linked.
+Work is actively ongoing to improve server side data aggregation and features so please give us some time to make improvements here!
 
 ## Issues
 If you run into issues with your system or downloading data:
