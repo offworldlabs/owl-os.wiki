@@ -128,7 +128,7 @@ To validate whether you are capturing aerial phenomena above you, like planes, o
 
 You can also let the system run for 4 hours, check back in, and hopefully it will display tracks of detected objects similar to this:
 
-<img width="800" height="440" alt="image" src="https://github.com/user-attachments/assets/6ca28c36-a0fe-4934-a66e-f58b22098c6a" />
+<img width="1200" height="300" alt="image" src="https://github.com/user-attachments/assets/6ca28c36-a0fe-4934-a66e-f58b22098c6a" />
 
 ### Experimenting with Other Towers & Frequencies
 You can always experiment with different frequencies, and this is actually encouraged. A VHF tower 30 miles away may perform worse than an UHF station 10 miles away, it all depends on your situation and setup. To compare performance, you have two options:
