@@ -13,7 +13,7 @@ What is bistatic radar? Hopefully you've read some of the basics on [our website
 
 <img width="455" height="413" alt="image" src="https://github.com/user-attachments/assets/a41f6e98-022c-4bab-ad82-f717ff5b3ed6" />
 
-Hopefully you've chosen an antenna and frequency such that your system can now detect signatures in the sky. To detect an object, your reference antenna picks up the baseline pilot signal directly from the transmitter, and the system compares it against the surveillance antenna, which picks up reflections of that same signal off nearby objects. A moving object shifts the frequency of its reflection slightly due to the [Doppler Effect](https://www.youtube.com/watch?v=Ur3F-JLdq_Q). By cross-correlating the two channels, we can measure two things: the object's range (from the time delay between the direct signal and the reflection) and its relative velocity (from the Doppler frequency shift).
+To detect an object, your reference antenna picks up the baseline pilot signal directly from the transmitter, and the system compares it against the surveillance antenna, which picks up reflections of that same signal off nearby objects. A moving object shifts the frequency of its reflection slightly due to the [Doppler Effect](https://www.youtube.com/watch?v=Ur3F-JLdq_Q). By cross-correlating the two channels, we can measure two things: the object's range (from the time delay between the direct signal and the reflection) and its relative velocity (from the Doppler frequency shift).
 
 Doppler shift example:
 
