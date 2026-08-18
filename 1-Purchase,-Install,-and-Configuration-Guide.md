@@ -12,20 +12,19 @@ The core components of the system are the Raspberry Pi, the RSPduo, the referenc
 ### Find Your Potential Local Towers
 Before you purchase your antennas, you first need to decide which tower you will use. This determines the antenna shape you need to purchase.
 
-#### Option A. If You Have Not Ordered or Have Not Received Our Hardware Yet
-
-1. Go to https://towers.retina.fm/ , or if you already have your system installed, use the "Find Towers" button in the configuration flow.
-1. Figure out your latitude, longitude, and altitude above sea level by allowing Tower Finder to use your location or by searching online.  The easiest way to get accurate lat and long data is to find the location of your home or node on google maps and right click, this will show very accurate coordinates that can be used.
+Figure out your latitude, longitude, and altitude above sea level by allowing Tower Finder to use your location or by searching online.  The easiest way to get accurate lat and long data is to find the location of your home or node on google maps and right click, this will show very accurate coordinates that can be used.
 
 <img width="592" height="404" alt="image" src="https://github.com/user-attachments/assets/6c806cc8-5d7a-4b68-b6a4-4e537679997a" />
 
-1. Change the data source to the correct country, or you will not get correct results.
+#### Option A. If You Have Not Ordered or Have Not Received Our Hardware Yet
+1. Go to [Tower Finder](https://towers.retina.fm/)
+1. Input your information and change the data source to the correct country, or you will not get correct results.
 
 #### Option B. If You Have Already Received Your Hardware
-1. Install your Pi and RSPduo per the Install section.
-1. Configure your Pi and RSPduo per the Configuration section. Follow the normal configuration process and use the "Find Towers" configuration section to identify the list of viable towers in your area.
+1. Install your Pi and RSPduo per the [Install Section](https://github.com/offworldlabs/owl-os/wiki/1-Purchase,-Install,-and-Configuration-Guide#install).
+1. Configure your Pi and RSPduo per the [Configuration Section](https://github.com/offworldlabs/owl-os/wiki/1-Purchase,-Install,-and-Configuration-Guide#configuration). Follow the normal configuration process and use the "Find Towers" configuration section to identify the list of viable towers in your area.
 
-#### Identifying The Frequencies of Your Towers
+#### Identifying The Frequencies of Usable Nearby Towers
 Once you have the list of towers from tower finder or from configuration:
 1. Find 2-3 towers within 20 miles of your house
 1. Prioritize a VHF tower (174-216MHz) over UHF (470-608MHz) if you can as it can capture further ranges generally but UHF is still a good option
@@ -49,20 +48,38 @@ Example antennas are shown [here](https://github.com/offworldlabs/owl-os/wiki/4-
 
 If you need to reflash your microSD card to reinstall your operating system for any reason, follow [these instructions](https://github.com/offworldlabs/owl-os/wiki/OWL-OS-microSD-Card-Imaging) to flash a 64 GB or larger card.
 
-### Antennas
-1. Mount your surveillance antenna as high as possible for best signal reception. At least 10 ft off the ground is recommended, but the higher the better. If mounting on the roof, use something like a chimney for stability.
+### Antenna Mounting
+1. Mount your surveillance antenna as high as possible for best signal reception. If mounting on the roof, use something like a chimney for stability.
 1. Your reference antenna is okay to mount indoors if it is smaller, but mounting it as high as possible is also recommended for best results.
-1. Connect your coax cables and route them as directly as possible to the location of your RSPduo.
+1. Connect your coax cables and route them as directly as possible to the location of your RSPduo.  You want to mount your antenna as close as possible to the RSPduo to keep the losses to a minimum with the signal.  
 1. Connect your reference coax cable to RSPduo antenna port 1 and your surveillance antenna to antenna port 2, using the SMA-to-coax adapters. Your reference antenna may already have an SMA connector on it.
-1. It is recommended you also get 2-4 ferrites for your system: install a ferrite at each end of the surveillance coax and, optionally, a ferrite at each end of the reference coax. To install a ferrite, run the coax through the ferrite core, then loop it back around once or twice through the core again for a total of 2-3 passes before connecting the coax.
+1. It is recommended you also get 2-4 ferrites for your system: install a ferrite at each end of the surveillance and reference antennas coax plugging in to the SDR, and optionally a ferrite at the antenna ends of the reference and surveillance coax. To install a ferrite, run the coax through the ferrite core, then loop it back around once or twice through the core again for a total of 2-3 passes before connecting the coax. Examples are shown [here](https://github.com/offworldlabs/owl-os/wiki/4-Troubleshooting-and-Tuning#cable-length-and-losses)
+
+### Antenna Direction
+**Reference Antenna Direction:** Face it directly toward the location of the transmitting antenna you have chosen.  We call an imaginary line from your system to the transmitting antenna the Baseline.
+**Surveillance Antenna Direction:** Imagine drawing a perpendicular line through the baseline.  You will likely have best results pointing your surveillance antenna somewhere along that perpendicular line to the baseline.  If you can locate the azimuth of the transmitting antenna that will likely tell you which side of the baseline to point your antenna toward as well.  
+
+An example is shown here:
+ 
+<img width="1174" height="500" alt="image" src="https://github.com/user-attachments/assets/76f0fe3c-8014-4375-88b1-a72f098dbe55" />
+
+Your antennas would probably need to look something like this:
+ 
+<img width="773" height="600" alt="image" src="https://github.com/user-attachments/assets/3f9786aa-e551-4a9f-8163-d2252312554d" />
+
+Generally point your antenna above the tree line for best results.  More on this [here](https://github.com/offworldlabs/owl-os/wiki/4-Troubleshooting-and-Tuning#cable-length-and-losses)
 
 ## Grounding
 <img width="619" height="898" alt="image" src="https://github.com/user-attachments/assets/575024fa-5bd5-4094-b7a7-ddd3f0de6a06" />
 
-Use a grounding block in your system to ground it both to the earth (using a rod) and to your home's service-entrance earth grounding location.
-
+Every jurisdiction is different so make sure to look up your local codes, but generally you will likely need to:
+1. Install grounding blocks near the entrance of the house for each antenna coax run
+1. Install a ground rod and connect your ground block to this
+1. Install a ground wire from your antenna mast to this new ground rod
+1. Install a ground wire from your new ground rod to your service entrance ground rod
 1. Confirm with your local authority what is required and who is qualified to install it.
-1. Often a copper #10 or #8 AWG wire is required to properly ground a system against lightning strikes.
+
+Often a copper #10 or #8 AWG wire is required to properly ground a system against lightning strikes to your new ground rod.  Something like a bare 6 gauge wire may be required for your connection from one ground rod to another.
 
 _Limitation of Liability — Grounding. Offworld Labs is not responsible or liable for any death, injury, property damage, fire, or equipment failure resulting from improper, incomplete, or non-code-compliant grounding, bonding, or earthing of this antenna system. Proper grounding in accordance with all applicable electrical codes and local authority (AHJ) requirements is the sole responsibility of the installer and/or owner._
 
@@ -84,14 +101,13 @@ Once the Raspberry Pi is powered on and all of the components are plugged in suc
 1. Choose the tower and its accompanying frequency you would like to use, and select Save & Continue.
 
 ## Operation
-Congratulations — if you've made it this far, you are all done and your system is now capturing data! Your data will be captured and uploaded to the Offworld Labs servers and made publicly available each day for anyone to post-process. Here are some other helpful tips to monitor your system:
+Congratulations, if you've made it this far, you are all done and your system is now capturing data! Your data will be captured and uploaded to the Offworld Labs servers and made publicly available each day for anyone to post-process. Here are some other helpful tips to monitor your system:
 
 ### Monitoring Real-Time Data
 To monitor the system and the data it is picking up, go to your node dashboard at owl.local. The data being collected is explained more in depth [here](https://github.com/offworldlabs/owl-os/wiki/3-Understanding-Node-Data).
 
 ### Validating Your Data
 To validate whether you are capturing aerial phenomena above you, like planes, open two screens side by side:
-
 * Open the max-hold map from the controller screens.
 * Navigate another tab to your owl.local home page and open the ADS-B map of your area.
 * Confirm that when a plane flies by at a certain distance, you then see an expected track on the max-hold map at the same distance and time.
