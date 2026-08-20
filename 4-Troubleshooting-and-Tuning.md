@@ -215,6 +215,8 @@ If you decide to go higher or lower than -10dBFS it is also recommended that you
 ## Comparing Trace Results
 Once you have set your system up up and can confirm you are seeing tracks on the radar and 10s max hold plots you can leave it and come back in 4 hours to review the tracker preview plot.  
 
+One of the easier ways to validate if a new setup you have is working better than your previous setups is do an AB comparison.  First allow the system to run for 4 hours, take a screenshot of the tracker preview.  Then move to the new configuration settings, allow it to run for 4 hours, and compare their results, the one with more tracks is likely better.
+
 When first testing your system it may look like this:
 
 <img width="1442" height="400" alt="image" src="https://github.com/user-attachments/assets/a26e1213-f9e2-476b-9212-4b57fb0d22c0" />
@@ -224,8 +226,6 @@ and with some adjustments can then look like this:
 <img width="1347" height="307" alt="image" src="https://github.com/user-attachments/assets/c0e62974-15e1-486c-922f-e3b5e583cdcd" />
 
 Do not underestimate the power of configuring your system properly physically or through software! (These are direct screenshots of the improvements of my system as I learned)
-
-One of the easier ways to validate if a new setup you have is working better than your previous setups is do an AB comparison.  First allow the system to run for 4 hours, take a screenshot of the tracker preview.  Then move to the new configuration settings, allow it to run for 4 hours, and compare their results, the one with more tracks is likely better.
 
 It is good to note that there is a chance less flights did go by during one period rather than another so it is best to compare similar times of day (12-4pm tuesday vs 12-4pm wednesday) to have the best chance of having similar flights that go by over the 4 hour period.
 
