@@ -86,5 +86,5 @@ The final view we currently build at your node is the tracker view. It's still a
 * Spectrum: Reference channel waterfall
 * Timing: Processing time per stage
 
-## Theoretical UAP Data
+## Theoretical Target Data
 New page to be created.
