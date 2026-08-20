@@ -196,16 +196,32 @@ The system can also be mounted outdoors to help further reduce coax length by mo
 In certain cases if you are still getting a weak signal an amplifier is an optional addition for your system.  If your cable run is too lossy or your incoming signal is too weak this is an option, but it is best to exhaust the many other options listed on this page before doing this as we have not identified amplifiers that have been very helpful for this project yet.
  
 ### Software Configuration Settings
-#### Reference Gain Reduction — to update
- 
-#### Surveillance Gain Reduction — to update
- 
-#### Low Noise Amplifier State — to update
- 
-## Comparing Trace Results — to expand section
-Once you have confirmed signals you know are viable for use, you will probably need to do some A/B testing. For each frequency you are interested in, you will need to set up your hardware in the correct configuration to best receive the signal and detect anomalies (see the Hardware Setup section above for more on this), and set the correct configuration settings to measure it (see the Software Configuration section above for more).
-  
-### Node Trace Data
+We recommend you try the autocalibrate option first to get a sense of the ballpark values that your LNA and Gain settings should be set to before you try adjusting anything manually.
 
+It is also best if decide to manually change your settings to make sure your Bandwidth Number = 0 to get best results for your detections.
 
-### A/B Testing with Node Trace Data — to expand section
+The goal in auto calibrate and manually calibrating yourself is to get your reference and surveillance settings to be as high as possible without crossing 0dBFS, this typically means with variation in signal strength depending on the day you probably want to aim for about -10dBFS on each channel to get as high as possible without risk of overloading.  If the signal overloads it will no longer detect aerial objects.
+
+#### Low Noise Amplifier State 
+This is a gain setting that as you decrease from 9 down to 1 will non-linearly increase the gains on both your reference and surveillance antennas.  This should be chosen first before working with the finer Reference and Surveillance gain reduction settings.
+
+LNA should be set as high as possible without passing -10dBFS on both channels.  Once you have this as high as possible feel free to then adjust reference and gain reduction.
+
+#### Reference and Surveillance Gain Reduction
+These are finer gain adjustments intended for each channel independently.  It's about a 1:1 ratio of change as opposed to LNA being non-linear, so if you adjust reference down from 59 to 58 expect dBFS to increase by about +1.  
+
+If you decide to go higher or lower than -10dBFS it is also recommended that you try to keep Reference and Surveillance at similar dBFS levels as the algorithm performs better this way.
+
+## Comparing Trace Results
+Once you have set your system up up and can confirm you are seeing tracks on the radar and 10s max hold plots you can leave it and come back in 4 hours to review the tracker preview plot.  A typical plot may look like this:
+
+<img width="1347" height="307" alt="image" src="https://github.com/user-attachments/assets/c0e62974-15e1-486c-922f-e3b5e583cdcd" />
+
+One of the easier ways to validate if a new setup you have is working better than your previous setups is do an AB comparison.  First allow the system to run for 4 hours, take a screenshot of the tracker preview.  Then move to the new configuration settings, allow it to run for 4 hours, and compare their results, the one with more tracks is likely better.
+
+It is good to note that there is a chance less flights did go by during one period rather than another so it is best to compare similar times of day (12-4pm tuesday vs 12-4pm wednesday) to have the best chance of having similar flights that go by over the 4 hour period.
+
+## Minimum SNR
+If you aren't seeing tracks of some planes going by you can decrease the Minimum SNR value in the Retina Tracker section which sets the threshold for what is considered a detection.
+
+You have way too much noise you can raise the minimum SNR value to filter out what is probably noise.
