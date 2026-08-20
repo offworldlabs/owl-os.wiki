@@ -217,7 +217,7 @@ Once you have set your system up up and can confirm you are seeing tracks on the
 
 When first testing your system it may look like this:
 
-<img width="1442" height="813" alt="image" src="https://github.com/user-attachments/assets/a26e1213-f9e2-476b-9212-4b57fb0d22c0" />
+<img width="1442" height="400" alt="image" src="https://github.com/user-attachments/assets/a26e1213-f9e2-476b-9212-4b57fb0d22c0" />
 
 and with some adjustments can then look like this:
 
