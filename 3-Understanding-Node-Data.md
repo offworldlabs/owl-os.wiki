@@ -87,4 +87,4 @@ The final view we currently build at your node is the tracker view. It's still a
 * Timing: Processing time per stage
 
 ## Theoretical Target Data
-New page to be created.
+Check out [this page](https://github.com/offworldlabs/owl-os/wiki/7-Theoretical-Target-Data) to see what things like birds, meteors, or UAP may look like on the RETINA system data.
