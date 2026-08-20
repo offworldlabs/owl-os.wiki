@@ -223,7 +223,7 @@ and with some adjustments can then look like this:
 
 <img width="1347" height="307" alt="image" src="https://github.com/user-attachments/assets/c0e62974-15e1-486c-922f-e3b5e583cdcd" />
 
-Do not underestimate the power of configuring your system properly physically or through software!
+Do not underestimate the power of configuring your system properly physically or through software! (These are direct screenshots of the improvements of my system as I learned)
 
 One of the easier ways to validate if a new setup you have is working better than your previous setups is do an AB comparison.  First allow the system to run for 4 hours, take a screenshot of the tracker preview.  Then move to the new configuration settings, allow it to run for 4 hours, and compare their results, the one with more tracks is likely better.
 
