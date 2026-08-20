@@ -215,7 +215,7 @@ If you decide to go higher or lower than -10dBFS it is also recommended that you
 ## Comparing Trace Results
 Once you have set your system up up and can confirm you are seeing tracks on the radar and 10s max hold plots you can leave it and come back in 4 hours to review the tracker preview plot.  
 
-One of the easier ways to validate if a new setup you have is working better than your previous setups is do an AB comparison.  First allow the system to run for 4 hours, take a screenshot of the tracker preview.  Then move to the new configuration settings, allow it to run for 4 hours, and compare their results, the one with more tracks is likely better.
+One of the easier ways to validate if a new setup you have is working better than your previous setups is do an AB comparison of Tracker Preview plots.  First allow the system to run for 4 hours, take a screenshot of the tracker preview.  Then move to the new configuration settings, allow it to run for 4 hours, and compare their results, the one with more tracks is likely better.
 
 When first testing your system it may look like this:
 
