@@ -83,8 +83,8 @@ The final view we currently build at your node is the tracker view. It's still a
 * Detections in Delay: Detection ranges over time
 * Detections in Doppler: Detection Dopplers over time
 * Detections in Delay-Doppler: Range vs. velocity scatter plot
-* Spectrum: Reference channel waterfall
-* Timing: Processing time per stage
+* Spectrum: Reference channel spectrum currently being seen
+* Timing: Processing time for each stage
 
 ## Theoretical Target Data
 Check out [this page](https://github.com/offworldlabs/owl-os/wiki/7-Theoretical-Target-Data) to see what things like birds, meteors, or UAP may look like on the RETINA system data.
