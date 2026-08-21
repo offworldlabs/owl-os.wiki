@@ -14,7 +14,7 @@ When your dBFS is too high and you are crossing over the 0dBFS threshold it then
 
 <img width="626" height="131" alt="image" src="https://github.com/user-attachments/assets/355d1999-567f-4c6e-9cd4-a65fac94a755" />
 
-The SDR can handle being overloaded to a certain degree, but if the overload is too high there is a known issue that it begins to reset, when it resets we then default to the green screen you see above.
+The SDR can handle being overloaded to a certain degree, but if the overload is too far over 0dBFS there is a known issue that it begins to reset, when it resets we then default to the green screen you see above.
 
 To fix this, set LNA = 9, Reference Gain Reduction = 59, and Surveillance Gain Reduction = 59.  It may take a couple tries as the SDR resetting constantly can cause communications problems with the Raspberry Pi.  Once the settings are set to their maximum feel free to auto calibrate and readjust to better gain settings.
 
