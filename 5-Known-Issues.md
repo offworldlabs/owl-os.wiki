@@ -1,13 +1,14 @@
 ### 1. My Radar Screen is turning green and crashing
 
+**What you are seeing:**
 <img width="600" height="359" alt="image" src="https://github.com/user-attachments/assets/36d524e5-0d4c-4a42-8d5c-a81d92a2783d" />
 
 When your dBFS is too high and you are crossing over the 0dBFS threshold it then goes into overload.
 
-Good:
+**Good but getting close to Overload:**
 <img width="629" height="144" alt="image" src="https://github.com/user-attachments/assets/6730bb88-f26f-4e04-aab2-f679372a9104" />
 
-Overload:
+**Overload:**
 <img width="626" height="131" alt="image" src="https://github.com/user-attachments/assets/355d1999-567f-4c6e-9cd4-a65fac94a755" />
 
 The SDR can handle being overloaded to a certain degree, but if the overload is too high there is a known issue that it begins to reset, when it resets we then default to the green screen you see above.
