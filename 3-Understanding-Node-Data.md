@@ -77,7 +77,7 @@ We also plan to support triangulation using a single surveillance antenna pickin
 ## Tracker Preview
 The final view we currently build at your node is the tracker view. It's still a work in progress, but the goal of this view is to highlight any objects that have flown overhead in the last 4 hours.
 
-<img width="1354" height="704" alt="image" src="https://github.com/user-attachments/assets/fc904d1e-dc03-4a0e-956e-39b8217a196d" />
+<img width="1354" height="500" alt="image" src="https://github.com/user-attachments/assets/fc904d1e-dc03-4a0e-956e-39b8217a196d" />
 
 ## Other Controller Views
 * Detections in Delay: Detection ranges over time
