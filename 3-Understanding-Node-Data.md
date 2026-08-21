@@ -34,15 +34,15 @@ To take the visualization a step further, we don't just want a single instant in
 
 Imagine [a car driving past you](https://www.youtube.com/watch?v=P8wx2ckyENk). As it approaches, you hear its horn at a higher pitch because the sound waves are compressed — this puts the car in the 0 to +300 Hz upper half of the Doppler map. At its closest point of approach (CPA), the track crosses the 0 Hz line. As it drives away, the pitch drops because the waves are stretched, which puts it in the 0 to -300 Hz lower half of the map.
 
-<img width="1283" height="400" alt="image" src="https://github.com/user-attachments/assets/b69af58c-1ab0-4f7b-86d5-d60bfdaea87b" />
+<img width="1300" height="400" alt="image" src="https://github.com/user-attachments/assets/1aa0ece2-b6aa-424e-97a8-d78f180991c0" />
 
 One limitation of a bistatic passive radar system is that it doesn't tell you the object's location on a map — only its range and speed. So when you see a detection, the object could be anywhere along a circle of that range around your node location.
 
-<img width="1305" height="400" alt="image" src="https://github.com/user-attachments/assets/77b8bf35-4ee0-4154-9d47-0663c9382554" />
+<img width="1294" height="400" alt="image" src="https://github.com/user-attachments/assets/4972df3c-dbee-428a-9a0d-2b7e49847777" />
 
 In reality your antenna is probably directional, with a certain cone of detection.  With some math we run in the node we are still able to derive which direction your antenna is probably facing, so you don't have to worry about the full circle around your location.  There's still the question of where within that narrower arc the object actually is.
 
-<img width="1290" height="400" alt="image" src="https://github.com/user-attachments/assets/dcb6393e-5b2b-4e93-bca2-679a9631d847" />
+<img width="1290" height="400" alt="image" src="https://github.com/user-attachments/assets/2c22880e-05c2-4f70-a6c4-d3fdccbfbd30" />
 
 There are a few ways we work around this:
 1. ADS-B
@@ -65,14 +65,14 @@ Another way to pin down an object's true location relative to the observing node
 
 If they both detect an object, there are two theoretical points where it could be.
 
-<img width="526" height="390" alt="image" src="https://github.com/user-attachments/assets/5fcf91ee-19ca-42f3-b3fe-4d47d5b9a510" />
+<img width="972" height="649" alt="image" src="https://github.com/user-attachments/assets/10d3a138-9fe0-4f45-99de-325b97397a67" />
 
 We can then do some math to interpolate which of the two points the object is most likely at.
 
 ## Triangulation with Multiple Towers
 We also plan to support triangulation using a single surveillance antenna picking up reflections from multiple towers. This isn't available yet, but keep an eye out for it in the future!
 
-<img width="928" height="628" alt="image" src="https://github.com/user-attachments/assets/72c9c06e-bc83-483b-a6f3-37e8e99cbc24" />
+<img width="966" height="645" alt="image" src="https://github.com/user-attachments/assets/a920a338-53f2-42f6-a4a2-31fe9f7c8945" />
 
 ## Tracker Preview
 The final view we currently build at your node is the tracker view. It's still a work in progress, but the goal of this view is to highlight any objects that have flown overhead in the last 4 hours.
