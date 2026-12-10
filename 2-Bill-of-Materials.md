@@ -888,7 +888,7 @@ word-wrap:break-word'>
 
 Device | Description | Required? | Provided with Offworld Labs Purchase | Link
 -- | -- | -- | -- | --
-Raspberry Pi (4GB RAM) | Main system processing | REQUIRED | PROVIDED | [Available worldwide](https://www.raspberrypi.com/products/raspberry-pi-5/)
+Raspberry Pi (2GB RAM or more) | Main system processing | REQUIRED | PROVIDED | [Available worldwide](https://www.raspberrypi.com/products/raspberry-pi-5/)
 Raspberry Pi Case & Power Supply | Housing & Power | REQUIRED | PROVIDED | [Available here](https://www.pishop.us/product/raspberry-pi-5-2gb/?searchid=0&search_query=Raspberry+Pi+5%2F2GB)
 64GB microSD SIM Card | Main system memory | REQUIRED | PROVIDED | [Sandisk Extreme](https://www.sandisk.com/products/memory-cards/microsd-cards/sandisk-extreme-uhs-i-microsd?sku=SDSQXAH-064G-GN6MA)
 SDRplay RSPduo | Signal Measurement | REQUIRED | PROVIDED | [Available from Manufacturer worldwide](https://www.sdrplay.uk/purchase/index.php)
